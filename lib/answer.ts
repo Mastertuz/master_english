@@ -3,7 +3,8 @@ export function normalizeAnswer(value: string): string {
   return value
     .toLowerCase()
     .replace(/ё/g, "е")
-    .replace(/[.,!?;:"'`«»()\-–—]/g, " ")
+    // ’ и ‘ — «умные» апострофы, их ставит клавиатура телефона: don’t = don't
+    .replace(/[.,!?;:"'`’‘«»()\-–—]/g, " ")
     .replace(/\s+/g, " ")
     .trim()
     // Снимаем начальные служебные слова, пока они есть: ответы «wedding»,

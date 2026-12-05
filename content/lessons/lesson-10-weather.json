@@ -1,0 +1,1730 @@
+{
+ "lessons": [
+  {
+   "number": 10,
+   "topic": "What's the weather like? Погода: как её описывать",
+   "description": "Как говорить о погоде по-английски: прилагательные на -y (sunny, rainy, foggy), It's cold и It's raining, There is, вопрос What's the weather like?, неисчисляемое weather, температура, погода обычно / сейчас / завтра, сочетания и идиомы; прогноз погоды, интервью, монолог и письмо в формате ОГЭ.",
+   "goal": "Описать погоду сейчас, обычную погоду в своём городе и прогноз на завтра без ошибок в It's, There is и weather",
+   "durationMin": 60,
+   "level": "A2",
+   "bookTitle": "",
+   "bookRef": "",
+   "timeline": [
+    {
+     "time": "0–5",
+     "title": "Разогрев",
+     "note": "Какая сегодня погода? Любимая погода"
+    },
+    {
+     "time": "5–13",
+     "title": "Лексика",
+     "note": "Погода: sun — sunny, явления природы"
+    },
+    {
+     "time": "13–20",
+     "title": "Правило 1",
+     "note": "It's cold / It's raining / There is"
+    },
+    {
+     "time": "20–27",
+     "title": "Правило 2",
+     "note": "What's the weather like?, weather неисчисляемое, температура"
+    },
+    {
+     "time": "27–34",
+     "title": "Чтение",
+     "note": "Прогноз погоды на выходные"
+    },
+    {
+     "time": "34–41",
+     "title": "Правило 3",
+     "note": "Обычно, сейчас, прогноз: will, going to, might; сравнение"
+    },
+    {
+     "time": "41–46",
+     "title": "Сочетания и идиомы",
+     "note": "heavy rain, strong wind, under the weather"
+    },
+    {
+     "time": "46–49",
+     "title": "Произношение",
+     "note": "weather, thunder, climate, lightning"
+    },
+    {
+     "time": "49–58",
+     "title": "Говорение",
+     "note": "Интервью и монолог в формате ОГЭ"
+    },
+    {
+     "time": "58–60",
+     "title": "Домашнее задание",
+     "note": "Объяснить задания и письмо Эмме"
+    }
+   ],
+   "blocks": [
+    {
+     "kind": "speaking",
+     "title": "Разогрев: какая сегодня погода?",
+     "paragraphs": [
+      "Ответьте на вопросы по-английски. Пока можно короткими фразами — к концу урока будем говорить развёрнуто."
+     ],
+     "rules": [],
+     "formulas": [],
+     "examples": [],
+     "prompts": [
+      "What's the weather like today? Look out of the window and describe it.",
+      "What's your favourite kind of weather? Why?",
+      "Do you check the weather forecast? Where?",
+      "What do you wear when it's freezing outside?"
+     ],
+     "vocab": [],
+     "audioUrl": "",
+     "audioTitle": "",
+     "videoUrl": "",
+     "videoTitle": "",
+     "subtitlesUrl": "",
+     "sample": "It's cold and cloudy today. It's about minus five degrees, and it might snow later.\nI like sunny and warm weather, because I can walk with my friends for hours.\nYes, I check the forecast on my phone every morning.\nWhen it's freezing, I wear a warm coat, a hat, a scarf and gloves.",
+     "transcript": "",
+     "imageUrl": "",
+     "hidden": false,
+     "text": "",
+     "tasks": []
+    },
+    {
+     "kind": "vocab",
+     "title": "Лексика: погода",
+     "paragraphs": [
+      "Прочитайте слова и повторите их вслух. Опишите погоду за окном тремя словами из списка.",
+      "Обратите внимание: у многих слов есть пара «существительное — прилагательное»: sun — sunny, rain — rainy."
+     ],
+     "rules": [],
+     "formulas": [],
+     "examples": [],
+     "prompts": [],
+     "vocab": [
+      {
+       "en": "sun — sunny",
+       "ru": "солнце — солнечный"
+      },
+      {
+       "en": "cloud — cloudy",
+       "ru": "облако — облачный, пасмурный"
+      },
+      {
+       "en": "rain — rainy",
+       "ru": "дождь — дождливый"
+      },
+      {
+       "en": "snow — snowy",
+       "ru": "снег — снежный"
+      },
+      {
+       "en": "wind — windy",
+       "ru": "ветер — ветреный"
+      },
+      {
+       "en": "fog — foggy",
+       "ru": "туман — туманный"
+      },
+      {
+       "en": "storm — stormy",
+       "ru": "буря, шторм — бурный, штормовой"
+      },
+      {
+       "en": "ice — icy",
+       "ru": "лёд — ледяной; гололёд на дорогах"
+      },
+      {
+       "en": "hot / warm",
+       "ru": "жаркий / тёплый"
+      },
+      {
+       "en": "cool / cold",
+       "ru": "прохладный / холодный"
+      },
+      {
+       "en": "freezing",
+       "ru": "очень холодный, морозный"
+      },
+      {
+       "en": "frosty",
+       "ru": "морозный (ясно и холодно)"
+      },
+      {
+       "en": "mild",
+       "ru": "мягкий, нехолодный (о зиме)"
+      },
+      {
+       "en": "wet / dry",
+       "ru": "сырой, дождливый / сухой"
+      },
+      {
+       "en": "humid",
+       "ru": "влажный, душный"
+      },
+      {
+       "en": "shower",
+       "ru": "кратковременный дождь, ливень"
+      },
+      {
+       "en": "drizzle",
+       "ru": "морось, мелкий дождь"
+      },
+      {
+       "en": "thunder / lightning",
+       "ru": "гром / молния"
+      },
+      {
+       "en": "thunderstorm",
+       "ru": "гроза"
+      },
+      {
+       "en": "hail",
+       "ru": "град"
+      },
+      {
+       "en": "frost",
+       "ru": "мороз; иней"
+      },
+      {
+       "en": "snowstorm",
+       "ru": "метель"
+      },
+      {
+       "en": "breeze",
+       "ru": "лёгкий ветерок"
+      },
+      {
+       "en": "heatwave",
+       "ru": "сильная жара (несколько дней)"
+      },
+      {
+       "en": "rainbow",
+       "ru": "радуга"
+      },
+      {
+       "en": "puddle",
+       "ru": "лужа"
+      },
+      {
+       "en": "slush",
+       "ru": "слякоть, талый снег"
+      },
+      {
+       "en": "weather forecast",
+       "ru": "прогноз погоды"
+      },
+      {
+       "en": "temperature",
+       "ru": "температура"
+      },
+      {
+       "en": "degree",
+       "ru": "градус"
+      }
+     ],
+     "audioUrl": "",
+     "audioTitle": "",
+     "videoUrl": "",
+     "videoTitle": "",
+     "subtitlesUrl": "",
+     "sample": "",
+     "transcript": "",
+     "imageUrl": "",
+     "hidden": false,
+     "text": "",
+     "tasks": []
+    },
+    {
+     "kind": "rule",
+     "title": "Правило 1: It's cold. It's raining. There is a storm.",
+     "paragraphs": [
+      "В английском у предложения всегда есть подлежащее. По-русски мы говорим «Холодно», «Идёт дождь», а по-английски на место подлежащего встаёт «пустое» it. Оно ничего не значит, но пропускать его нельзя."
+     ],
+     "rules": [
+      "Прилагательное описывает погоду: It's snowy. It's sunny.",
+      "Существительное называет само явление: There's a lot of snow. The sun is shining.",
+      "Не путайте: It's rainy — дождливо (вообще, весь день), It's raining — дождь идёт прямо сейчас."
+     ],
+     "formulas": [
+      "It is + прилагательное: какая погода\n\nIt's cold. · It's sunny today. · It was very windy yesterday.\n❌ Is cold.  ❌ Today is cold weather.  →  ✅ It's cold today.",
+      "It is + глагол-ing: что происходит прямо сейчас\n\nIt's raining. (идёт дождь) · It's snowing. (идёт снег)\nIt rained a lot last week. · It often snows in January.\n❌ The rain is going.  ❌ It is rain now.  →  ✅ It's raining.",
+      "Существительное → прилагательное: + y\n\ncloud → cloudy · rain → rainy · snow → snowy · wind → windy · storm → stormy\nsun → sunny (удваиваем n) · fog → foggy (удваиваем g)\nice → icy (e выпадает)\nБез -y: hot, warm, cool, cold, wet, dry, freezing, mild.",
+      "There is / There was: что-то есть или было\n\nThere's a strong wind today. · There was a storm last night.\nThere are dark clouds in the sky. · There's a lot of snow in the park."
+     ],
+     "examples": [],
+     "prompts": [],
+     "vocab": [],
+     "audioUrl": "",
+     "audioTitle": "",
+     "videoUrl": "",
+     "videoTitle": "",
+     "subtitlesUrl": "",
+     "sample": "",
+     "transcript": "",
+     "imageUrl": "",
+     "hidden": false,
+     "text": "",
+     "tasks": [
+      {
+       "id": "l10-r1-1",
+       "kind": "choice",
+       "prompt": "Выберите вариант: ___ very cold today.",
+       "options": [
+        "It's",
+        "Is",
+        "Today is",
+        "There is"
+       ],
+       "optionValues": [
+        "It's",
+        "Is",
+        "Today is",
+        "There is"
+       ],
+       "answer": "It's",
+       "explanation": "В английском нужно подлежащее: It's cold today.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r1-2",
+       "kind": "fill",
+       "prompt": "Впишите прилагательное от sun: It's a ___ day — let's go to the beach.",
+       "options": [],
+       "optionValues": [],
+       "answer": "sunny",
+       "explanation": "sun → sunny: удваиваем n и добавляем -y.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r1-3",
+       "kind": "fill",
+       "prompt": "Впишите прилагательное от fog: It's ___ — I can't see the road.",
+       "options": [],
+       "optionValues": [],
+       "answer": "foggy",
+       "explanation": "fog → foggy: удваиваем g и добавляем -y.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r1-4",
+       "kind": "choice",
+       "prompt": "Выберите вариант: Take an umbrella — it ___ .",
+       "options": [
+        "is raining",
+        "rains",
+        "is rain",
+        "raining"
+       ],
+       "optionValues": [
+        "is raining",
+        "rains",
+        "is rain",
+        "raining"
+       ],
+       "answer": "is raining",
+       "explanation": "Дождь идёт прямо сейчас — It's raining (Present Continuous).",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r1-5",
+       "kind": "choice",
+       "prompt": "Выберите вариант: There ___ a terrible storm last night.",
+       "options": [
+        "was",
+        "were",
+        "it was",
+        "had"
+       ],
+       "optionValues": [
+        "was",
+        "were",
+        "it was",
+        "had"
+       ],
+       "answer": "was",
+       "explanation": "Было явление в прошлом — There was a storm.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r1-6",
+       "kind": "fill",
+       "prompt": "Впишите прилагательное от ice: Be careful — the roads are ___ .",
+       "options": [],
+       "optionValues": [],
+       "answer": "icy",
+       "explanation": "ice → icy: буква e выпадает.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      }
+     ]
+    },
+    {
+     "kind": "rule",
+     "title": "Правило 2: как спросить о погоде, weather и температура",
+     "paragraphs": [
+      "Weather — неисчисляемое существительное: у него нет артикля a и нет множественного числа, а глагол после него стоит в единственном числе."
+     ],
+     "rules": [
+      "weather [ˈweðə] — погода; whether [ˈweðə] — «ли»: I don't know whether it will rain. Звучат одинаково, пишутся по-разному.",
+      "climate — климат, погода в местности за много лет: Russia has a continental climate. weather — погода в конкретный день."
+     ],
+     "formulas": [
+      "Как спросить о погоде\n\nWhat's the weather like today? — It's sunny and warm.\nWhat was the weather like in Sochi? — It was hot.\nWhat's the weather going to be like tomorrow?\nHow's the weather? — тоже можно, но без like.\n❌ How is the weather like?  ❌ What weather is today?",
+      "Weather — неисчисляемое\n\nWhat nice weather! (❌ What a nice weather!)\nWe had terrible weather on holiday.\nThe weather is (❌ are) awful today.\nin bad weather · in hot weather · in the rain (под дождём, ❌ under the rain)",
+      "Температура\n\nIt's twenty degrees. (+20 °C)\nIt's minus five. / It's five degrees below zero. (−5 °C)\nIt's zero. · The temperature is above zero / below zero.\nThe temperature is rising / falling. — температура растёт / падает.\nВ России и Великобритании — по Цельсию (Celsius), в США — по Фаренгейту (Fahrenheit)."
+     ],
+     "examples": [],
+     "prompts": [],
+     "vocab": [],
+     "audioUrl": "",
+     "audioTitle": "",
+     "videoUrl": "",
+     "videoTitle": "",
+     "subtitlesUrl": "",
+     "sample": "",
+     "transcript": "",
+     "imageUrl": "",
+     "hidden": false,
+     "text": "",
+     "tasks": [
+      {
+       "id": "l10-r2-1",
+       "kind": "choice",
+       "prompt": "Выберите правильный вопрос:",
+       "options": [
+        "What's the weather like today?",
+        "How is the weather like today?",
+        "What weather is today?",
+        "Which is the weather today?"
+       ],
+       "optionValues": [
+        "What's the weather like today?",
+        "How is the weather like today?",
+        "What weather is today?",
+        "Which is the weather today?"
+       ],
+       "answer": "What's the weather like today?",
+       "explanation": "What's the weather like? — стандартный вопрос о погоде. How — без like.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r2-2",
+       "kind": "choice",
+       "prompt": "Выберите правильное восклицание:",
+       "options": [
+        "What lovely weather!",
+        "What a lovely weather!",
+        "What lovely weathers!",
+        "How lovely weather!"
+       ],
+       "optionValues": [
+        "What lovely weather!",
+        "What a lovely weather!",
+        "What lovely weathers!",
+        "How lovely weather!"
+       ],
+       "answer": "What lovely weather!",
+       "explanation": "Weather неисчисляемое, поэтому без a и без -s: What lovely weather!",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r2-3",
+       "kind": "fill",
+       "prompt": "Впишите слово: It's minus ten. = It's ten degrees ___ zero.",
+       "options": [],
+       "optionValues": [],
+       "answer": "below",
+       "explanation": "Ниже нуля — below zero, выше нуля — above zero.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r2-4",
+       "kind": "choice",
+       "prompt": "Выберите вариант: The weather ___ awful yesterday.",
+       "options": [
+        "was",
+        "were",
+        "is",
+        "been"
+       ],
+       "optionValues": [
+        "was",
+        "were",
+        "is",
+        "been"
+       ],
+       "answer": "was",
+       "explanation": "Weather — единственное число, а yesterday — прошедшее время: was.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r2-5",
+       "kind": "fill",
+       "prompt": "Впишите weather или whether: I don't know ___ it will snow tomorrow.",
+       "options": [],
+       "optionValues": [],
+       "answer": "whether",
+       "explanation": "«Ли» — whether. Погода — weather.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r2-6",
+       "kind": "choice",
+       "prompt": "Выберите вариант: Don't walk ___ the rain without an umbrella.",
+       "options": [
+        "in",
+        "under",
+        "on",
+        "at"
+       ],
+       "optionValues": [
+        "in",
+        "under",
+        "on",
+        "at"
+       ],
+       "answer": "in",
+       "explanation": "Под дождём — in the rain.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      }
+     ]
+    },
+    {
+     "kind": "reading",
+     "title": "Чтение: прогноз погоды на выходные",
+     "paragraphs": [
+      "Прочитайте прогноз погоды и ответьте на вопросы. Найдите в тексте все прогнозы с will, going to, might и may."
+     ],
+     "rules": [],
+     "formulas": [],
+     "examples": [],
+     "prompts": [],
+     "vocab": [],
+     "audioUrl": "",
+     "audioTitle": "",
+     "videoUrl": "",
+     "videoTitle": "",
+     "subtitlesUrl": "",
+     "sample": "",
+     "transcript": "",
+     "imageUrl": "",
+     "hidden": false,
+     "text": "Weekend weather in Moscow\n\nGood morning! Here is the weather forecast for the next three days.\n\nToday, Friday, it's going to be cold and cloudy, with a temperature of about minus five degrees. There might be some light snow in the afternoon, so the roads could be slippery in the evening. Drive carefully!\n\nOn Saturday the clouds will clear, and it will be sunny and frosty. The temperature will drop to minus twelve at night, so wear a warm hat and gloves. It's a perfect day for skating in the park.\n\nOn Sunday the weather will change. A strong wind will bring heavy snow from the west, and there may be a snowstorm in the evening. The temperature will rise to zero, so on Monday morning you can expect a lot of slush on the streets.\n\nNext week will be milder, with temperatures above zero and some rain. But winter isn't over yet!",
+     "tasks": [
+      {
+       "id": "l10-read-1",
+       "kind": "choice",
+       "prompt": "What will the weather be like on Saturday?",
+       "options": [
+        "Sunny and frosty",
+        "Cloudy and rainy",
+        "Windy with heavy snow",
+        "Warm and wet"
+       ],
+       "optionValues": [
+        "Sunny and frosty",
+        "Cloudy and rainy",
+        "Windy with heavy snow",
+        "Warm and wet"
+       ],
+       "answer": "Sunny and frosty",
+       "explanation": "On Saturday the clouds will clear, and it will be sunny and frosty.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-read-2",
+       "kind": "choice",
+       "prompt": "When might there be some light snow?",
+       "options": [
+        "On Friday afternoon",
+        "On Saturday morning",
+        "On Sunday morning",
+        "Next week"
+       ],
+       "optionValues": [
+        "On Friday afternoon",
+        "On Saturday morning",
+        "On Sunday morning",
+        "Next week"
+       ],
+       "answer": "On Friday afternoon",
+       "explanation": "Today, Friday… There might be some light snow in the afternoon.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-read-3",
+       "kind": "choice",
+       "prompt": "Why should drivers be careful on Friday evening?",
+       "options": [
+        "The roads might be slippery",
+        "There will be thick fog",
+        "There will be a thunderstorm",
+        "It will be very hot"
+       ],
+       "optionValues": [
+        "The roads might be slippery",
+        "There will be thick fog",
+        "There will be a thunderstorm",
+        "It will be very hot"
+       ],
+       "answer": "The roads might be slippery",
+       "explanation": "…the roads could be slippery in the evening. Drive carefully!",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-read-4",
+       "kind": "choice",
+       "prompt": "What will the temperature be on Sunday?",
+       "options": [
+        "About zero",
+        "Minus twelve",
+        "Minus five",
+        "Above ten"
+       ],
+       "optionValues": [
+        "About zero",
+        "Minus twelve",
+        "Minus five",
+        "Above ten"
+       ],
+       "answer": "About zero",
+       "explanation": "The temperature will rise to zero.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-read-5",
+       "kind": "choice",
+       "prompt": "What will the streets be like on Monday morning?",
+       "options": [
+        "Full of slush",
+        "Dry and sunny",
+        "Covered with frost",
+        "Hot and humid"
+       ],
+       "optionValues": [
+        "Full of slush",
+        "Dry and sunny",
+        "Covered with frost",
+        "Hot and humid"
+       ],
+       "answer": "Full of slush",
+       "explanation": "…on Monday morning you can expect a lot of slush on the streets.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-read-6",
+       "kind": "fill",
+       "prompt": "Найдите в тексте слово «метель» и впишите его: There may be a ___ in the evening.",
+       "options": [],
+       "optionValues": [],
+       "answer": "snowstorm",
+       "explanation": "Snowstorm — метель, снежная буря.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      }
+     ]
+    },
+    {
+     "kind": "rule",
+     "title": "Правило 3: погода обычно, сейчас и завтра",
+     "paragraphs": [
+      "Время глагола зависит от того, о какой погоде речь: обычной для этого места, той, что за окном, или будущей."
+     ],
+     "rules": [],
+     "formulas": [
+      "Обычно, как правило — Present Simple\n\nIt often rains in London. · It snows a lot in Siberia.\nIn summer it is usually hot in Sochi.\nМаркеры: usually, often, always, sometimes, in winter, every year.",
+      "Прямо сейчас — Present Continuous\n\nLook! It's snowing. · The sun is shining. · The wind is blowing.\nМаркеры: now, at the moment, Look!, Listen!",
+      "Прогнозы — will, be going to, might\n\nwill — прогноз, мнение: I think it will be warm tomorrow. The forecast says it will rain.\nbe going to — видим признаки сейчас: Look at those black clouds! It's going to rain.\nmight — не уверены: Take an umbrella. It might rain later.\n❌ It will raining.  ❌ It's going rain.  ❌ It might to rain.",
+      "Сравнение\n\nIt's colder than yesterday. · Today is the hottest day of the year.\nIt's getting warmer. (становится теплее) · It's getting dark. (темнеет)"
+     ],
+     "examples": [],
+     "prompts": [],
+     "vocab": [],
+     "audioUrl": "",
+     "audioTitle": "",
+     "videoUrl": "",
+     "videoTitle": "",
+     "subtitlesUrl": "",
+     "sample": "",
+     "transcript": "",
+     "imageUrl": "",
+     "hidden": false,
+     "text": "",
+     "tasks": [
+      {
+       "id": "l10-r3-1",
+       "kind": "choice",
+       "prompt": "Выберите вариант: In Saint Petersburg it often ___ in autumn.",
+       "options": [
+        "rains",
+        "is raining",
+        "rain",
+        "will rains"
+       ],
+       "optionValues": [
+        "rains",
+        "is raining",
+        "rain",
+        "will rains"
+       ],
+       "answer": "rains",
+       "explanation": "Обычная погода, маркер often — Present Simple: it rains.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r3-2",
+       "kind": "choice",
+       "prompt": "Выберите вариант: Look out of the window! It ___ .",
+       "options": [
+        "is snowing",
+        "snows",
+        "snow",
+        "snowed"
+       ],
+       "optionValues": [
+        "is snowing",
+        "snows",
+        "snow",
+        "snowed"
+       ],
+       "answer": "is snowing",
+       "explanation": "Look! — происходит сейчас: Present Continuous.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r3-3",
+       "kind": "choice",
+       "prompt": "Выберите вариант: Look at those black clouds! It ___ rain.",
+       "options": [
+        "is going to",
+        "is going",
+        "will to",
+        "might to"
+       ],
+       "optionValues": [
+        "is going to",
+        "is going",
+        "will to",
+        "might to"
+       ],
+       "answer": "is going to",
+       "explanation": "Видим признаки сейчас — be going to + V1.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r3-4",
+       "kind": "choice",
+       "prompt": "Выберите вариант: Take an umbrella. It ___ rain later — I'm not sure.",
+       "options": [
+        "might",
+        "must",
+        "is",
+        "has to"
+       ],
+       "optionValues": [
+        "might",
+        "must",
+        "is",
+        "has to"
+       ],
+       "answer": "might",
+       "explanation": "Не уверены — might + V1.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r3-5",
+       "kind": "fill",
+       "prompt": "Впишите сравнительную степень от cold: Today it's ___ than yesterday.",
+       "options": [],
+       "optionValues": [],
+       "answer": "colder",
+       "explanation": "cold → colder (than).",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r3-6",
+       "kind": "fill",
+       "prompt": "Впишите превосходную степень от hot: July is usually the ___ month of the year.",
+       "options": [],
+       "optionValues": [],
+       "answer": "hottest",
+       "explanation": "hot → the hottest: удваиваем t.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      }
+     ]
+    },
+    {
+     "kind": "rule",
+     "title": "Сочетания и идиомы о погоде",
+     "paragraphs": [
+      "По-английски дождь не «сильный», а «тяжёлый»: heavy rain. Такие сочетания лучше запоминать целиком — дословный перевод часто не работает."
+     ],
+     "rules": [],
+     "formulas": [
+      "Прилагательное + погода\n\nheavy rain / heavy snow — сильный дождь / снег (❌ strong rain)\nstrong wind — сильный ветер\nlight rain / light snow — небольшой дождь / снег\nthick fog — густой туман · clear sky — ясное небо · bright sunshine — яркое солнце",
+      "Глаголы\n\nThe sun is shining. · The wind is blowing. · The snow is melting. (тает)\nIt's pouring. — льёт как из ведра\nget wet — промокнуть · get cold — замёрзнуть · catch a cold — простудиться",
+      "Идиомы\n\nIt's raining cats and dogs. — льёт как из ведра (шутливо, немного старомодно)\nfeel under the weather — неважно себя чувствовать\ncome rain or shine — в любую погоду, что бы ни случилось\nbe on cloud nine — быть на седьмом небе от счастья\nEvery cloud has a silver lining. — нет худа без добра"
+     ],
+     "examples": [],
+     "prompts": [],
+     "vocab": [],
+     "audioUrl": "",
+     "audioTitle": "",
+     "videoUrl": "",
+     "videoTitle": "",
+     "subtitlesUrl": "",
+     "sample": "",
+     "transcript": "",
+     "imageUrl": "",
+     "hidden": false,
+     "text": "",
+     "tasks": [
+      {
+       "id": "l10-r4-1",
+       "kind": "choice",
+       "prompt": "Выберите вариант: There was very ___ rain last night, and the streets were flooded.",
+       "options": [
+        "heavy",
+        "strong",
+        "big",
+        "fat"
+       ],
+       "optionValues": [
+        "heavy",
+        "strong",
+        "big",
+        "fat"
+       ],
+       "answer": "heavy",
+       "explanation": "Сильный дождь — heavy rain.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r4-2",
+       "kind": "choice",
+       "prompt": "Выберите вариант: A ___ wind was blowing all day.",
+       "options": [
+        "strong",
+        "heavy",
+        "thick",
+        "fat"
+       ],
+       "optionValues": [
+        "strong",
+        "heavy",
+        "thick",
+        "fat"
+       ],
+       "answer": "strong",
+       "explanation": "Сильный ветер — strong wind.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r4-3",
+       "kind": "choice",
+       "prompt": "Выберите вариант: We couldn't see the bridge because of the ___ fog.",
+       "options": [
+        "thick",
+        "strong",
+        "tall",
+        "fat"
+       ],
+       "optionValues": [
+        "thick",
+        "strong",
+        "tall",
+        "fat"
+       ],
+       "answer": "thick",
+       "explanation": "Густой туман — thick fog.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r4-4",
+       "kind": "choice",
+       "prompt": "Что значит: I'm feeling a bit under the weather today.",
+       "options": [
+        "Мне немного нездоровится",
+        "Я попал под дождь",
+        "Мне жарко",
+        "У меня отличное настроение"
+       ],
+       "optionValues": [
+        "Мне немного нездоровится",
+        "Я попал под дождь",
+        "Мне жарко",
+        "У меня отличное настроение"
+       ],
+       "answer": "Мне немного нездоровится",
+       "explanation": "feel under the weather — неважно себя чувствовать.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-r4-5",
+       "kind": "fill",
+       "prompt": "Впишите слово «промок»: I forgot my umbrella and got very ___ .",
+       "options": [],
+       "optionValues": [],
+       "answer": "wet",
+       "explanation": "Промокнуть — get wet.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      }
+     ]
+    },
+    {
+     "kind": "rule",
+     "title": "Произношение: трудные слова о погоде",
+     "paragraphs": [
+      "Русская подсказка в скобках — приблизительное чтение; точные звуки показывает транскрипция."
+     ],
+     "rules": [],
+     "formulas": [
+      "Звуки /ð/ и /θ/ — язык между зубами\n\nweather /ˈweðə/ (уэ́зэ) — звонкий звук, как в this\nthunder /ˈθʌndə/ (са́ндэ) — глухой звук, как в think · thunderstorm /ˈθʌndəstɔːm/\nweather и whether звучат одинаково.",
+      "Слова, в которых часто ошибаются\n\nclimate /ˈklaɪmət/ (кла́ймэт, ❌ «климат»)\ntemperature /ˈtemprətʃə/ (тэ́мпрэчэ)\nCelsius /ˈselsiəs/ (сэ́лсиэс) · degree /dɪˈɡriː/ (дигри́)\nhumid /ˈhjuːmɪd/ (хью́мид) · breeze /briːz/ (бриз) · freezing /ˈfriːzɪŋ/ (фри́зинг)\nicy /ˈaɪsi/ (а́йси) · foggy /ˈfɒɡi/ (фо́ги)",
+      "lightning или lighting?\n\nlightning /ˈlaɪtnɪŋ/ — молния: There was thunder and lightning.\nlighting /ˈlaɪtɪŋ/ — освещение: The lighting in this room is bad."
+     ],
+     "examples": [],
+     "prompts": [],
+     "vocab": [],
+     "audioUrl": "",
+     "audioTitle": "",
+     "videoUrl": "",
+     "videoTitle": "",
+     "subtitlesUrl": "",
+     "sample": "",
+     "transcript": "",
+     "imageUrl": "",
+     "hidden": false,
+     "text": "",
+     "tasks": [
+      {
+       "id": "l10-pron-1",
+       "kind": "choice",
+       "prompt": "В каком слове звук /θ/, как в think?",
+       "options": [
+        "thunder",
+        "weather",
+        "whether",
+        "breeze"
+       ],
+       "optionValues": [
+        "thunder",
+        "weather",
+        "whether",
+        "breeze"
+       ],
+       "answer": "thunder",
+       "explanation": "thunder /ˈθʌndə/ — глухой звук /θ/; в weather и whether — звонкий /ð/.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-pron-2",
+       "kind": "choice",
+       "prompt": "Как пишется «молния»?",
+       "options": [
+        "lightning",
+        "lighting",
+        "lightening",
+        "litning"
+       ],
+       "optionValues": [
+        "lightning",
+        "lighting",
+        "lightening",
+        "litning"
+       ],
+       "answer": "lightning",
+       "explanation": "Молния — lightning; lighting — освещение.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      },
+      {
+       "id": "l10-pron-3",
+       "kind": "choice",
+       "prompt": "Где ударение в слове climate?",
+       "options": [
+        "на первом слоге: CLI-mate",
+        "на втором слоге: cli-MATE"
+       ],
+       "optionValues": [
+        "на первом слоге: CLI-mate",
+        "на втором слоге: cli-MATE"
+       ],
+       "answer": "на первом слоге: CLI-mate",
+       "explanation": "climate /ˈklaɪmət/ — ударение на первом слоге.",
+       "x": -1,
+       "y": -1,
+       "w": 0
+      }
+     ]
+    },
+    {
+     "kind": "speaking",
+     "title": "Говорение: интервью о погоде (задание 2 ОГЭ)",
+     "paragraphs": [
+      "Ответьте на каждый вопрос полно: прямой ответ и одна-две подробности. Ответ одним словом на экзамене дал бы 0 баллов."
+     ],
+     "rules": [],
+     "formulas": [],
+     "examples": [],
+     "prompts": [
+      "What's your favourite season? Why do you like it?",
+      "What do you usually do on rainy days?",
+      "Do you like snow? Why or why not?",
+      "What was the weather like during your last holiday?",
+      "What would you recommend a tourist to wear in your town in winter?",
+      "How does the weather influence your mood?"
+     ],
+     "vocab": [],
+     "audioUrl": "",
+     "audioTitle": "",
+     "videoUrl": "",
+     "videoTitle": "",
+     "subtitlesUrl": "",
+     "sample": "My favourite season is summer. I like it because it's warm and sunny, and we have long holidays.\nOn rainy days I usually stay at home. I read books or watch films with my family.\nYes, I love snow. When it snows, my friends and I go skiing or have snowball fights.\nIt was hot and sunny. It was about thirty degrees, so we swam in the sea every day.\nI would recommend wearing a warm coat, a hat and gloves, because it can be minus twenty. Warm boots are also a good idea, because the streets are often icy.\nWhen it's sunny, I feel happy and full of energy. On grey rainy days I sometimes feel a bit sad and tired.",
+     "transcript": "",
+     "imageUrl": "",
+     "hidden": false,
+     "text": "",
+     "tasks": []
+    },
+    {
+     "kind": "speaking",
+     "title": "Говорение: монолог о погоде (задание 3 ОГЭ)",
+     "paragraphs": [
+      "Task 3. You are going to give a talk about weather and seasons. You will have to start in 1.5 minutes and speak for not more than 2 minutes (10–12 sentences).",
+      "Начните со вступления (I'd like to tell you about…), раскройте все четыре пункта по 2–3 фразы и закончите заключением (That's all I wanted to say about…)."
+     ],
+     "rules": [],
+     "formulas": [],
+     "examples": [],
+     "prompts": [
+      "what the weather is usually like in your hometown in different seasons;",
+      "which season you like most, and why;",
+      "how the weather influences people's mood and plans;",
+      "whether you check the weather forecast, and why."
+     ],
+     "vocab": [],
+     "audioUrl": "",
+     "audioTitle": "",
+     "videoUrl": "",
+     "videoTitle": "",
+     "subtitlesUrl": "",
+     "sample": "I'd like to tell you about the weather in my hometown.\nIn winter it is usually cold and snowy in Moscow, and the temperature can drop to minus twenty. Spring is often rainy, but it gets warmer every week. Summer is warm and sunny, although sometimes there are thunderstorms. Autumn is cool and windy, and it often rains.\nAs for me, I like winter most of all, because I love skating and snowball fights. Besides, the city looks beautiful when everything is white.\nWeather influences people a lot: on sunny days they feel happy, and on grey rainy days many people feel tired.\nI check the weather forecast every morning on my phone. It helps me decide what to wear and whether to take an umbrella.\nThat's all I wanted to say about the weather.",
+     "transcript": "",
+     "imageUrl": "",
+     "hidden": false,
+     "text": "",
+     "tasks": []
+    }
+   ],
+   "words": [
+    {
+     "english": "forecast",
+     "russian": "прогноз (погоды)",
+     "partOfSpeech": "noun",
+     "transcription": "/ˈfɔːkɑːst/",
+     "example": "The forecast says it will snow tomorrow.",
+     "definition": "a statement about what the weather will be like in the next few days",
+     "definitionRu": "сообщение о том, какая будет погода в ближайшие дни",
+     "audioUrl": "",
+     "imageUrl": "",
+     "order": 0
+    },
+    {
+     "english": "temperature",
+     "russian": "температура",
+     "partOfSpeech": "noun",
+     "transcription": "/ˈtemprətʃə/",
+     "example": "The temperature dropped to minus fifteen.",
+     "definition": "how hot or cold something is",
+     "definitionRu": "насколько что-то горячее или холодное",
+     "audioUrl": "",
+     "imageUrl": "",
+     "order": 1
+    },
+    {
+     "english": "degree",
+     "russian": "градус",
+     "partOfSpeech": "noun",
+     "transcription": "/dɪˈɡriː/",
+     "example": "It's twenty degrees outside.",
+     "definition": "a unit for measuring how hot or cold something is",
+     "definitionRu": "единица измерения тепла и холода",
+     "audioUrl": "",
+     "imageUrl": "",
+     "order": 2
+    },
+    {
+     "english": "freezing",
+     "russian": "очень холодный, морозный",
+     "partOfSpeech": "adjective",
+     "transcription": "/ˈfriːzɪŋ/",
+     "example": "It's freezing outside — wear your hat!",
+     "definition": "extremely cold",
+     "definitionRu": "очень сильно холодный",
+     "audioUrl": "",
+     "imageUrl": "",
+     "order": 3
+    },
+    {
+     "english": "humid",
+     "russian": "влажный, душный",
+     "partOfSpeech": "adjective",
+     "transcription": "/ˈhjuːmɪd/",
+     "example": "Summer in Singapore is hot and humid.",
+     "definition": "hot, with a lot of water in the air",
+     "definitionRu": "жаркий, с большим количеством влаги в воздухе",
+     "audioUrl": "",
+     "imageUrl": "",
+     "order": 4
+    },
+    {
+     "english": "shower",
+     "russian": "кратковременный дождь",
+     "partOfSpeech": "noun",
+     "transcription": "/ˈʃaʊə/",
+     "example": "There will be showers in the afternoon.",
+     "definition": "a short period of rain",
+     "definitionRu": "непродолжительный дождь",
+     "audioUrl": "",
+     "imageUrl": "",
+     "order": 5
+    },
+    {
+     "english": "thunderstorm",
+     "russian": "гроза",
+     "partOfSpeech": "noun",
+     "transcription": "/ˈθʌndəstɔːm/",
+     "example": "We stayed at home because of the thunderstorm.",
+     "definition": "a storm with loud noises and flashes of light in the sky",
+     "definitionRu": "буря с громкими раскатами и вспышками света в небе",
+     "audioUrl": "",
+     "imageUrl": "",
+     "order": 6
+    },
+    {
+     "english": "breeze",
+     "russian": "лёгкий ветерок",
+     "partOfSpeech": "noun",
+     "transcription": "/briːz/",
+     "example": "A cool breeze was blowing from the sea.",
+     "definition": "a light, pleasant wind",
+     "definitionRu": "слабый приятный ветер",
+     "audioUrl": "",
+     "imageUrl": "",
+     "order": 7
+    },
+    {
+     "english": "heatwave",
+     "russian": "сильная жара",
+     "partOfSpeech": "noun",
+     "transcription": "/ˈhiːtweɪv/",
+     "example": "During the heatwave the temperature reached 38 degrees.",
+     "definition": "a period of unusually hot weather",
+     "definitionRu": "период необычно жаркой погоды",
+     "audioUrl": "",
+     "imageUrl": "",
+     "order": 8
+    },
+    {
+     "english": "frost",
+     "russian": "мороз; иней",
+     "partOfSpeech": "noun",
+     "transcription": "/frɒst/",
+     "example": "In the morning the grass was white with frost.",
+     "definition": "a thin white layer of ice that forms on surfaces when it is very cold",
+     "definitionRu": "тонкий белый слой льда, который появляется на поверхностях в сильный холод",
+     "audioUrl": "",
+     "imageUrl": "",
+     "order": 9
+    },
+    {
+     "english": "slippery",
+     "russian": "скользкий",
+     "partOfSpeech": "adjective",
+     "transcription": "/ˈslɪpəri/",
+     "example": "Be careful — the roads are slippery today.",
+     "definition": "smooth, wet or icy, so it is easy to fall on it",
+     "definitionRu": "такой, на котором легко поскользнуться и упасть",
+     "audioUrl": "",
+     "imageUrl": "",
+     "order": 10
+    },
+    {
+     "english": "mild",
+     "russian": "мягкий, нехолодный (о погоде)",
+     "partOfSpeech": "adjective",
+     "transcription": "/maɪld/",
+     "example": "We had a mild winter with very little snow.",
+     "definition": "not as cold as usual",
+     "definitionRu": "не такой холодный, как обычно",
+     "audioUrl": "",
+     "imageUrl": "",
+     "order": 11
+    }
+   ],
+   "homework": {
+    "title": "Домашнее задание к уроку 10",
+    "intro": "Погода: прилагательные на -y, It's и There is, вопросы о погоде и температура, времена в прогнозах, сочетания и идиомы; чтение письма из Лондона, ответное письмо и план монолога в формате ОГЭ.",
+    "tasks": [
+     {
+      "section": "1. Лексика: какая погода",
+      "kind": "FILL",
+      "prompt": "Впишите прилагательное от cloud: It's grey and ___ — the sun is hidden.",
+      "text": "",
+      "options": [],
+      "answer": "cloudy",
+      "explanation": "cloud → cloudy.",
+      "rule": "",
+      "order": 0
+     },
+     {
+      "section": "1. Лексика: какая погода",
+      "kind": "FILL",
+      "prompt": "Впишите прилагательное от wind: It's very ___ today — my hat flew away!",
+      "text": "",
+      "options": [],
+      "answer": "windy",
+      "explanation": "wind → windy.",
+      "rule": "",
+      "order": 1
+     },
+     {
+      "section": "1. Лексика: какая погода",
+      "kind": "FILL",
+      "prompt": "Впишите прилагательное от storm: It was a dark and ___ night.",
+      "text": "",
+      "options": [],
+      "answer": "stormy",
+      "explanation": "storm → stormy.",
+      "rule": "",
+      "order": 2
+     },
+     {
+      "section": "1. Лексика: какая погода",
+      "kind": "FILL",
+      "prompt": "Впишите прилагательное от rain: Autumn in London is often ___ .",
+      "text": "",
+      "options": [],
+      "answer": "rainy",
+      "explanation": "rain → rainy.",
+      "rule": "",
+      "order": 3
+     },
+     {
+      "section": "1. Лексика: какая погода",
+      "kind": "FILL",
+      "prompt": "Впишите прилагательное от snow: We love ___ winters because we can go skiing.",
+      "text": "",
+      "options": [],
+      "answer": "snowy",
+      "explanation": "snow → snowy.",
+      "rule": "",
+      "order": 4
+     },
+     {
+      "section": "1. Лексика: какая погода",
+      "kind": "FILL",
+      "prompt": "Впишите прилагательное от sun: It was ___ all week, so we went to the beach every day.",
+      "text": "",
+      "options": [],
+      "answer": "sunny",
+      "explanation": "sun → sunny: удваиваем n.",
+      "rule": "",
+      "order": 5
+     },
+     {
+      "section": "1. Лексика: какая погода",
+      "kind": "CHOICE",
+      "prompt": "Выберите слово: very light rain with tiny drops is called ___ .",
+      "text": "",
+      "options": [
+       "drizzle",
+       "hail",
+       "slush",
+       "frost"
+      ],
+      "answer": "drizzle",
+      "explanation": "Drizzle — морось, мелкий дождь.",
+      "rule": "",
+      "order": 6
+     },
+     {
+      "section": "1. Лексика: какая погода",
+      "kind": "CHOICE",
+      "prompt": "Выберите слово: small balls of ice that fall from the sky are called ___ .",
+      "text": "",
+      "options": [
+       "hail",
+       "fog",
+       "breeze",
+       "drizzle"
+      ],
+      "answer": "hail",
+      "explanation": "Hail — град.",
+      "rule": "",
+      "order": 7
+     },
+     {
+      "section": "1. Лексика: какая погода",
+      "kind": "CHOICE",
+      "prompt": "Выберите слово: wet, dirty, melting snow on the streets is ___ .",
+      "text": "",
+      "options": [
+       "slush",
+       "frost",
+       "breeze",
+       "hail"
+      ],
+      "answer": "slush",
+      "explanation": "Slush — слякоть, талый снег.",
+      "rule": "",
+      "order": 8
+     },
+     {
+      "section": "2. It's… или There is…",
+      "kind": "CHOICE",
+      "prompt": "Выберите вариант: ___ hot yesterday, so we went swimming.",
+      "text": "",
+      "options": [
+       "It was",
+       "Was",
+       "There was",
+       "It were"
+      ],
+      "answer": "It was",
+      "explanation": "Погода в прошлом — It was + прилагательное.",
+      "rule": "",
+      "order": 9
+     },
+     {
+      "section": "2. It's… или There is…",
+      "kind": "CHOICE",
+      "prompt": "Выберите вариант: ___ a lot of snow in the park.",
+      "text": "",
+      "options": [
+       "There is",
+       "It is",
+       "Is",
+       "It has"
+      ],
+      "answer": "There is",
+      "explanation": "Что-то есть (снег как вещество) — There is.",
+      "rule": "",
+      "order": 10
+     },
+     {
+      "section": "2. It's… или There is…",
+      "kind": "CHOICE",
+      "prompt": "Выберите вариант: Listen! It ___ outside.",
+      "text": "",
+      "options": [
+       "is raining",
+       "rains",
+       "is rain",
+       "rainy"
+      ],
+      "answer": "is raining",
+      "explanation": "Listen! — дождь идёт сейчас: It's raining.",
+      "rule": "",
+      "order": 11
+     },
+     {
+      "section": "2. It's… или There is…",
+      "kind": "CHOICE",
+      "prompt": "Выберите правильное предложение:",
+      "text": "",
+      "options": [
+       "It's cold today.",
+       "Today is cold weather.",
+       "Is cold today.",
+       "Today cold."
+      ],
+      "answer": "It's cold today.",
+      "explanation": "Нужно подлежащее it: It's cold today.",
+      "rule": "",
+      "order": 12
+     },
+     {
+      "section": "3. Вопросы о погоде и температура",
+      "kind": "CHOICE",
+      "prompt": "Выберите правильный вопрос:",
+      "text": "",
+      "options": [
+       "What was the weather like in Sochi?",
+       "How was the weather like in Sochi?",
+       "What weather was in Sochi?",
+       "How the weather was in Sochi?"
+      ],
+      "answer": "What was the weather like in Sochi?",
+      "explanation": "What was the weather like…? — с like; How was the weather? — без like.",
+      "rule": "",
+      "order": 13
+     },
+     {
+      "section": "3. Вопросы о погоде и температура",
+      "kind": "CHOICE",
+      "prompt": "Выберите правильное предложение:",
+      "text": "",
+      "options": [
+       "We had terrible weather on holiday.",
+       "We had a terrible weather on holiday.",
+       "We had terrible weathers on holiday.",
+       "We had the terribles weather on holiday."
+      ],
+      "answer": "We had terrible weather on holiday.",
+      "explanation": "Weather неисчисляемое: без a и без -s.",
+      "rule": "",
+      "order": 14
+     },
+     {
+      "section": "3. Вопросы о погоде и температура",
+      "kind": "FILL",
+      "prompt": "Впишите слово «минус»: It's ___ fifteen — wear your warmest coat!",
+      "text": "",
+      "options": [],
+      "answer": "minus",
+      "explanation": "−15 °C — It's minus fifteen.",
+      "rule": "",
+      "order": 15
+     },
+     {
+      "section": "3. Вопросы о погоде и температура",
+      "kind": "FILL",
+      "prompt": "Впишите weather или whether: The ___ in Sochi is warm even in October.",
+      "text": "",
+      "options": [],
+      "answer": "weather",
+      "explanation": "Погода — weather; «ли» — whether.",
+      "rule": "",
+      "order": 16
+     },
+     {
+      "section": "4. Погода обычно, сейчас и в будущем",
+      "kind": "CHOICE",
+      "prompt": "Выберите вариант: It ___ a lot in Siberia in winter.",
+      "text": "",
+      "options": [
+       "snows",
+       "is snowing",
+       "snowing",
+       "will snowing"
+      ],
+      "answer": "snows",
+      "explanation": "Обычная погода — Present Simple: it snows.",
+      "rule": "",
+      "order": 17
+     },
+     {
+      "section": "4. Погода обычно, сейчас и в будущем",
+      "kind": "CHOICE",
+      "prompt": "Выберите вариант: Don't go out now — the wind ___ really hard.",
+      "text": "",
+      "options": [
+       "is blowing",
+       "blows",
+       "blow",
+       "blowed"
+      ],
+      "answer": "is blowing",
+      "explanation": "Now — происходит сейчас: is blowing.",
+      "rule": "",
+      "order": 18
+     },
+     {
+      "section": "4. Погода обычно, сейчас и в будущем",
+      "kind": "CHOICE",
+      "prompt": "Выберите вариант: The forecast says it ___ sunny tomorrow.",
+      "text": "",
+      "options": [
+       "will be",
+       "is being",
+       "be",
+       "will"
+      ],
+      "answer": "will be",
+      "explanation": "Прогноз — will + V1: it will be sunny.",
+      "rule": "",
+      "order": 19
+     },
+     {
+      "section": "4. Погода обычно, сейчас и в будущем",
+      "kind": "CHOICE",
+      "prompt": "Выберите вариант: The sky is black. It ___ start raining any minute.",
+      "text": "",
+      "options": [
+       "is going to",
+       "is going",
+       "will to",
+       "goes to"
+      ],
+      "answer": "is going to",
+      "explanation": "Видим признаки — be going to + V1.",
+      "rule": "",
+      "order": 20
+     },
+     {
+      "section": "4. Погода обычно, сейчас и в будущем",
+      "kind": "CHOICE",
+      "prompt": "Выберите вариант: I'm not sure, but it ___ snow at the weekend.",
+      "text": "",
+      "options": [
+       "might",
+       "must",
+       "is going",
+       "has"
+      ],
+      "answer": "might",
+      "explanation": "Не уверены — might + V1.",
+      "rule": "",
+      "order": 21
+     },
+     {
+      "section": "4. Погода обычно, сейчас и в будущем",
+      "kind": "FILL",
+      "prompt": "Впишите сравнительную степень от warm: It's getting ___ every day — spring is coming!",
+      "text": "",
+      "options": [],
+      "answer": "warmer",
+      "explanation": "warm → warmer; It's getting warmer — становится теплее.",
+      "rule": "",
+      "order": 22
+     },
+     {
+      "section": "4. Погода обычно, сейчас и в будущем",
+      "kind": "FILL",
+      "prompt": "Впишите превосходную степень от cold: January is the ___ month in Moscow.",
+      "text": "",
+      "options": [],
+      "answer": "coldest",
+      "explanation": "cold → the coldest.",
+      "rule": "",
+      "order": 23
+     },
+     {
+      "section": "5. Сочетания и идиомы",
+      "kind": "CHOICE",
+      "prompt": "Выберите вариант: Drive slowly — there's ___ fog on the road.",
+      "text": "",
+      "options": [
+       "thick",
+       "strong",
+       "high",
+       "fat"
+      ],
+      "answer": "thick",
+      "explanation": "Густой туман — thick fog.",
+      "rule": "",
+      "order": 24
+     },
+     {
+      "section": "5. Сочетания и идиомы",
+      "kind": "CHOICE",
+      "prompt": "Выберите вариант: The match was cancelled because of ___ snow.",
+      "text": "",
+      "options": [
+       "heavy",
+       "strong",
+       "hard",
+       "big"
+      ],
+      "answer": "heavy",
+      "explanation": "Сильный снегопад — heavy snow.",
+      "rule": "",
+      "order": 25
+     },
+     {
+      "section": "5. Сочетания и идиомы",
+      "kind": "CHOICE",
+      "prompt": "Что значит: Our team trains every Saturday, come rain or shine.",
+      "text": "",
+      "options": [
+       "в любую погоду",
+       "только в хорошую погоду",
+       "только зимой",
+       "когда идёт дождь"
+      ],
+      "answer": "в любую погоду",
+      "explanation": "come rain or shine — в любую погоду, что бы ни случилось.",
+      "rule": "",
+      "order": 26
+     },
+     {
+      "section": "5. Сочетания и идиомы",
+      "kind": "CHOICE",
+      "prompt": "Что значит: When she passed the exam, she was on cloud nine.",
+      "text": "",
+      "options": [
+       "была на седьмом небе от счастья",
+       "очень устала",
+       "расстроилась",
+       "заболела"
+      ],
+      "answer": "была на седьмом небе от счастья",
+      "explanation": "be on cloud nine — быть на седьмом небе.",
+      "rule": "",
+      "order": 27
+     },
+     {
+      "section": "5. Сочетания и идиомы",
+      "kind": "FILL",
+      "prompt": "Впишите глагол «тает»: The sun is shining and the snow is ___ .",
+      "text": "",
+      "options": [],
+      "answer": "melting",
+      "explanation": "melt — таять: the snow is melting.",
+      "rule": "",
+      "order": 28
+     },
+     {
+      "section": "6. Чтение: письмо Эммы из Лондона",
+      "kind": "READING",
+      "prompt": "Прочитайте письмо и выберите ответ: Why does Emma always carry an umbrella?",
+      "text": "From: Emma@mail.uk\nSubject: Weather\n\nHi!\n\nThanks for your email! People say that Londoners talk about the weather all the time, and it's true! The weather here changes very quickly. In the morning it can be sunny, and an hour later there are dark clouds and a shower.\n\nWinters in London are mild. It rarely snows, and the temperature is usually above zero, about five or six degrees. But it's often grey, wet and windy, so I always carry an umbrella.\n\nSummers are warm but not very hot — usually around twenty-two degrees. Last July we had a heatwave, and it was thirty-five degrees! The Underground was like an oven.\n\nMy favourite season is spring, because the parks are full of flowers and the days get longer.\n\nWhat's the weather like in your town in winter? What do you like to do on cold days? Which season do you like best and why?\n\nWrite back soon!\nEmma",
+      "options": [
+       "The weather is often wet and changes quickly",
+       "It snows a lot in London",
+       "She likes its colour",
+       "It is very hot in summer"
+      ],
+      "answer": "The weather is often wet and changes quickly",
+      "explanation": "…it's often grey, wet and windy, so I always carry an umbrella.",
+      "rule": "",
+      "order": 29
+     },
+     {
+      "section": "6. Чтение: письмо Эммы из Лондона",
+      "kind": "READING",
+      "prompt": "Прочитайте письмо и выберите ответ: What are winters in London like?",
+      "text": "From: Emma@mail.uk\nSubject: Weather\n\nHi!\n\nThanks for your email! People say that Londoners talk about the weather all the time, and it's true! The weather here changes very quickly. In the morning it can be sunny, and an hour later there are dark clouds and a shower.\n\nWinters in London are mild. It rarely snows, and the temperature is usually above zero, about five or six degrees. But it's often grey, wet and windy, so I always carry an umbrella.\n\nSummers are warm but not very hot — usually around twenty-two degrees. Last July we had a heatwave, and it was thirty-five degrees! The Underground was like an oven.\n\nMy favourite season is spring, because the parks are full of flowers and the days get longer.\n\nWhat's the weather like in your town in winter? What do you like to do on cold days? Which season do you like best and why?\n\nWrite back soon!\nEmma",
+      "options": [
+       "Mild and not very snowy",
+       "Very cold and snowy",
+       "Hot and humid",
+       "Dry and sunny"
+      ],
+      "answer": "Mild and not very snowy",
+      "explanation": "Winters in London are mild. It rarely snows…",
+      "rule": "",
+      "order": 30
+     },
+     {
+      "section": "6. Чтение: письмо Эммы из Лондона",
+      "kind": "READING",
+      "prompt": "Прочитайте письмо и выберите ответ: What happened last July?",
+      "text": "From: Emma@mail.uk\nSubject: Weather\n\nHi!\n\nThanks for your email! People say that Londoners talk about the weather all the time, and it's true! The weather here changes very quickly. In the morning it can be sunny, and an hour later there are dark clouds and a shower.\n\nWinters in London are mild. It rarely snows, and the temperature is usually above zero, about five or six degrees. But it's often grey, wet and windy, so I always carry an umbrella.\n\nSummers are warm but not very hot — usually around twenty-two degrees. Last July we had a heatwave, and it was thirty-five degrees! The Underground was like an oven.\n\nMy favourite season is spring, because the parks are full of flowers and the days get longer.\n\nWhat's the weather like in your town in winter? What do you like to do on cold days? Which season do you like best and why?\n\nWrite back soon!\nEmma",
+      "options": [
+       "There was a heatwave",
+       "It snowed",
+       "There was a big storm",
+       "It rained every day"
+      ],
+      "answer": "There was a heatwave",
+      "explanation": "Last July we had a heatwave, and it was thirty-five degrees!",
+      "rule": "",
+      "order": 31
+     },
+     {
+      "section": "6. Чтение: письмо Эммы из Лондона",
+      "kind": "READING",
+      "prompt": "Прочитайте письмо и выберите ответ: Why does Emma like spring?",
+      "text": "From: Emma@mail.uk\nSubject: Weather\n\nHi!\n\nThanks for your email! People say that Londoners talk about the weather all the time, and it's true! The weather here changes very quickly. In the morning it can be sunny, and an hour later there are dark clouds and a shower.\n\nWinters in London are mild. It rarely snows, and the temperature is usually above zero, about five or six degrees. But it's often grey, wet and windy, so I always carry an umbrella.\n\nSummers are warm but not very hot — usually around twenty-two degrees. Last July we had a heatwave, and it was thirty-five degrees! The Underground was like an oven.\n\nMy favourite season is spring, because the parks are full of flowers and the days get longer.\n\nWhat's the weather like in your town in winter? What do you like to do on cold days? Which season do you like best and why?\n\nWrite back soon!\nEmma",
+      "options": [
+       "The parks are full of flowers and the days get longer",
+       "It is always sunny",
+       "There is a lot of snow",
+       "It is very hot"
+      ],
+      "answer": "The parks are full of flowers and the days get longer",
+      "explanation": "…because the parks are full of flowers and the days get longer.",
+      "rule": "",
+      "order": 32
+     },
+     {
+      "section": "7. Письмо: ответ Эмме (задание 35 ОГЭ)",
+      "kind": "TEACHER",
+      "prompt": "Напишите ответ Эмме (письмо из раздела 6) на английском: ответьте на три её вопроса — какая погода зимой в вашем городе, что вы делаете в холодные дни, какое время года любите и почему. 100–120 слов, по правилам письма: обращение, благодарность, ответы по абзацам, Write back soon, Best wishes, имя.",
+      "text": "",
+      "options": [],
+      "answer": "",
+      "explanation": "Dear Emma,\n\nThanks for your email! It was great to hear from you.\n\nIn my town winters are long and cold. It often snows, and the temperature is usually about minus ten degrees, but sometimes it drops to minus twenty-five.\n\nOn cold days I like staying at home with a cup of hot tea and a good book. But when it's sunny and frosty, my friends and I go skating in the park.\n\nMy favourite season is summer, because it's warm and sunny, and we have long holidays. I usually spend them at the seaside.\n\nSorry, I have to go now. Write back soon!\n\nBest wishes,\nMasha",
+      "rule": "100–120 слов",
+      "order": 33
+     },
+     {
+      "section": "8. Говорение: монолог о погоде",
+      "kind": "TEACHER",
+      "prompt": "Подготовьте монолог на 10–12 фраз (задание 3 ОГЭ) о погоде и временах года по плану из урока: обычная погода в вашем городе в разные сезоны; любимое время года и почему; как погода влияет на настроение и планы людей; смотрите ли вы прогноз погоды и зачем. Здесь запишите план: 2–3 ключевых слова на каждый пункт. Монолог расскажете на уроке.",
+      "text": "",
+      "options": [],
+      "answer": "",
+      "explanation": "I'd like to tell you about the weather in my hometown.\nIn winter it is usually cold and snowy in Moscow, and the temperature can drop to minus twenty. Spring is often rainy, but it gets warmer every week. Summer is warm and sunny, although sometimes there are thunderstorms. Autumn is cool and windy, and it often rains.\nAs for me, I like winter most of all, because I love skating and snowball fights. Besides, the city looks beautiful when everything is white.\nWeather influences people a lot: on sunny days they feel happy, and on grey rainy days many people feel tired.\nI check the weather forecast every morning on my phone. It helps me decide what to wear and whether to take an umbrella.\nThat's all I wanted to say about the weather.",
+      "rule": "План из 4 пунктов, монолог 10–12 фраз",
+      "order": 34
+     }
+    ]
+   }
+  }
+ ]
+}
