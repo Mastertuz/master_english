@@ -30,17 +30,18 @@ const SHOWS: Record<
     audio?: boolean;
     video?: boolean;
     image?: boolean;
+    illustration?: boolean;
     text?: boolean;
     tasks?: boolean;
   }
 > = {
   text: { paragraphs: true, examples: true },
-  rule: { rules: true, formulas: true, examples: true },
+  rule: { paragraphs: true, rules: true, formulas: true, examples: true, tasks: true },
   tasks: { tasks: true },
-  vocab: { vocab: true },
+  vocab: { paragraphs: true, vocab: true },
   listening: { audio: true, tasks: true },
-  reading: { text: true, tasks: true },
-  speaking: { prompts: true },
+  reading: { paragraphs: true, text: true, tasks: true, illustration: true },
+  speaking: { paragraphs: true, prompts: true, examples: true, illustration: true },
   video: { video: true, tasks: true },
   page: { image: true, tasks: true },
 };
@@ -155,6 +156,20 @@ export function BlockEditor({
           placeholder="Present Simple"
         />
 
+        <details>
+          <summary className="cursor-pointer text-[13.5px] font-medium text-ink-700">
+            Точка продолжения урока
+          </summary>
+          <div className="mt-2">
+            <TextField
+              label="После какого раздела перейти сюда"
+              value={block.resumeAfter}
+              onChange={(resumeAfter) => patch({ resumeAfter })}
+              hint="Укажите название пройденного раздела, чтобы вверху урока появилась ссылка на этот блок."
+            />
+          </div>
+        </details>
+
         {shows.paragraphs ? (
           <ListField
             label="Абзацы"
@@ -215,6 +230,24 @@ export function BlockEditor({
             rows={5}
             placeholder="Anna arrives at the airport two hours before her flight…"
           />
+        ) : null}
+
+        {shows.illustration ? (
+          <div className="space-y-3">
+            <ImageField
+              label="Иллюстрация"
+              value={block.imageUrl}
+              onChange={(imageUrl) => patch({ imageUrl })}
+            />
+            {block.imageUrl ? (
+              <TextField
+                label="Описание изображения"
+                value={block.imageAlt}
+                onChange={(imageAlt) => patch({ imageAlt })}
+                hint="Кратко опишите, что видно на изображении"
+              />
+            ) : null}
+          </div>
         ) : null}
 
         {shows.audio ? (

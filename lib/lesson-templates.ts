@@ -11,6 +11,7 @@ export function emptyBlock(kind: LessonBlockKind): LessonBlock {
   return {
     kind,
     title: "",
+    resumeAfter: "",
     paragraphs: [],
     rules: [],
     formulas: [],
@@ -25,6 +26,7 @@ export function emptyBlock(kind: LessonBlockKind): LessonBlock {
     sample: "",
     transcript: "",
     imageUrl: "",
+    imageAlt: "",
     hidden: false,
     text: "",
     tasks: [],

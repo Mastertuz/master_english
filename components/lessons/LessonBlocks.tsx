@@ -49,6 +49,7 @@ export function LessonBlocks({
   completed = false,
   canSeeHidden = false,
   isTeacher = false,
+  resumeIndex,
   review,
 }: {
   blocks: LessonBlock[];
@@ -67,6 +68,7 @@ export function LessonBlocks({
   canSeeHidden?: boolean;
   /** Преподавателю показываем образцы развёрнутых ответов */
   isTeacher?: boolean;
+  resumeIndex?: number;
   /**
    * Проверка работы ученика: id ответа по ключу задания. В этом режиме
    * задания только для чтения, зато под каждым можно написать комментарий.
@@ -214,8 +216,12 @@ export function LessonBlocks({
         block.hidden && !canSeeHidden ? null : (
         <section
           key={index}
+          id={resumeIndex === index ? "lesson-resume" : undefined}
+          tabIndex={resumeIndex === index ? -1 : undefined}
           className={`card p-5 sm:p-6 ${
             block.hidden ? "border-dashed opacity-60" : ""
+          } ${
+            resumeIndex === index ? "scroll-mt-40 target:border-brand-400" : ""
           }`}
         >
           <div className="mb-3 flex flex-wrap items-center gap-2">
@@ -233,6 +239,18 @@ export function LessonBlocks({
               </span>
             ) : null}
           </div>
+
+          {(block.kind === "reading" || block.kind === "speaking") && block.imageUrl ? (
+            <div className="my-4 flex justify-center overflow-hidden rounded-xl border border-ink-200 bg-ink-50">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={block.imageUrl}
+                alt={block.imageAlt}
+                loading={index === 0 ? "eager" : "lazy"}
+                className="block max-h-[35rem] w-auto max-w-full object-contain"
+              />
+            </div>
+          ) : null}
 
           {block.paragraphs.map((paragraph, i) => (
             <p

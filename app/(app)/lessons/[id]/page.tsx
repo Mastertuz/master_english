@@ -129,12 +129,12 @@ export default async function LessonPage({
   // Урок, отмеченный преподавателем как пройденный, можно открыть
   // с правильными ответами
   const completed = Boolean(lesson.assignments[0]?.completedAt);
-  // Образцы развёрнутых ответов ученику не отдаём вовсе: LessonBlocks —
-  // клиентский компонент, и всё, что мы ему передали, видно в исходниках
-  // страницы, даже если на экране оно не нарисовано
+  // Материалы преподавателя не сериализуем для ученика.
   const blocks = asBlocks(version?.blocks ?? lesson.blocks).map((block) =>
     isAdmin ? block : { ...block, sample: "" },
   );
+  const resumeIndex = blocks.findIndex((block) => !block.hidden && block.resumeAfter && block.title);
+  const resumeBlock = blocks[resumeIndex];
   const timeline = asTimeline(
     version ? (version.timeline ?? lesson.timeline) : lesson.timeline,
   );
@@ -210,6 +210,25 @@ export default async function LessonPage({
         ) : null}
       </div>
 
+      {resumeBlock ? (
+        <aside
+          aria-labelledby="lesson-resume-heading"
+          className="card flex flex-wrap items-center justify-between gap-3 border-brand-200 bg-brand-50/60 p-4 sm:p-5"
+        >
+          <div>
+            <h2 id="lesson-resume-heading" className="text-[15px] font-semibold text-ink-900">
+              Продолжение с прошлого занятия
+            </h2>
+            <p className="mt-1 text-[14px] text-ink-700">
+              Если вы уже прошли «{resumeBlock.resumeAfter}», начните с блока «{resumeBlock.title}».
+            </p>
+          </div>
+          <a href="#lesson-resume" className="btn-primary btn-sm">
+            Продолжить урок <span aria-hidden="true">↓</span>
+          </a>
+        </aside>
+      ) : null}
+
       {timeline.length > 0 ? (
         <section className="card p-5">
           <h2 className="mb-3 text-[15px] font-semibold text-ink-900">
@@ -274,6 +293,7 @@ export default async function LessonPage({
       <SeenOnView lessonId={lesson.id} unseen={unseen} />
       <LessonBlocks
         blocks={blocks}
+        resumeIndex={resumeIndex}
         lessonId={lesson.id}
         answers={answers}
         comments={comments}

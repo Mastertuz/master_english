@@ -49,6 +49,8 @@ export type LessonBlockKind =
 export type LessonBlock = {
   kind: LessonBlockKind;
   title: string;
+  /** Название уже пройденного раздела, после которого можно перейти к этому блоку */
+  resumeAfter: string;
   paragraphs: string[];
   rules: string[];
   formulas: string[];
@@ -63,13 +65,13 @@ export type LessonBlock = {
   /** Дорожка субтитров WebVTT к видео */
   subtitlesUrl: string;
   /**
-   * Образец развёрнутого ответа: монолог, диалог, письмо. Виден только
-   * преподавателю — ученик должен построить ответ сам.
+   * Образцы ответов и заметки к проведению блока для преподавателя.
    */
   sample: string;
   transcript: string;
-  /** Скан страницы учебника */
+  /** Скан страницы учебника или иллюстрация к чтению и говорению */
   imageUrl: string;
+  imageAlt: string;
   /**
    * Блок скрыт от ученика. Преподаватель его видит с пометкой: например,
    * разбор вопросов с прошлого занятия нужен на самом уроке, а в материалах
@@ -158,6 +160,7 @@ export function asBlocks(value: unknown): LessonBlock[] {
     return {
       kind,
       title: text(item.title),
+      resumeAfter: text(item.resumeAfter).trim(),
       paragraphs: strings(item.paragraphs),
       rules: strings(item.rules),
       formulas: strings(item.formulas),
@@ -172,6 +175,7 @@ export function asBlocks(value: unknown): LessonBlock[] {
       sample: text(item.sample),
       transcript: text(item.transcript),
       imageUrl: text(item.imageUrl),
+      imageAlt: text(item.imageAlt),
       hidden: item.hidden === true,
       text: text(item.text),
       tasks,
