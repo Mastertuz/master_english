@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { after } from "next/server";
-import { asBlocks, taskKey } from "@/lib/lesson-content";
+import { archivedLessonTasks, asBlocks, taskKey } from "@/lib/lesson-content";
 import { notifyAboutComment } from "@/lib/notifications";
 import { prisma } from "@/lib/prisma";
 import { getCurrentUser } from "@/lib/session";
@@ -12,6 +12,14 @@ export type LessonAnswerInput = {
   value: string;
   isCorrect: boolean;
 };
+
+async function archivedKeys(lessonId: string): Promise<string[]> {
+  const lesson = await prisma.lesson.findUnique({
+    where: { id: lessonId },
+    select: { blocks: true },
+  });
+  return archivedLessonTasks(asBlocks(lesson?.blocks)).map((item) => item.key);
+}
 
 /**
  * Сохраняет ответы ученика на задания внутри урока — в том числе на поля
@@ -37,6 +45,7 @@ export async function saveLessonAnswersAction(
     if (!assigned) return;
   }
 
+  const archived = new Set(await archivedKeys(lessonId));
   const clean = answers
     .filter((answer) => answer.taskKey)
     .slice(0, 100)
@@ -44,7 +53,10 @@ export async function saveLessonAnswersAction(
       taskKey: answer.taskKey.slice(0, 64),
       value: answer.value.slice(0, 500),
       isCorrect: answer.isCorrect,
-    }));
+    }))
+    .filter((answer) => !archived.has(answer.taskKey));
+
+  if (clean.length === 0) return;
 
   await prisma.$transaction(
     clean.map((answer) =>
@@ -79,8 +91,9 @@ export async function keepLessonAnswersAction(
   const keys = taskKeys.filter(Boolean).slice(0, 200);
   if (keys.length === 0) return { ok: true, saved: 0 };
 
+  const archived = await archivedKeys(lessonId);
   const { count } = await prisma.lessonTaskAnswer.updateMany({
-    where: { lessonId, userId: user.id, taskKey: { in: keys } },
+    where: { lessonId, userId: user.id, taskKey: { in: keys, notIn: archived } },
     data: { saved: true },
   });
 
@@ -95,16 +108,17 @@ export async function keepLessonAnswersAction(
  */
 export async function resetLessonAnswersAction(
   lessonId: string,
-  taskKey?: string,
+  key?: string,
 ): Promise<void> {
   const user = await getCurrentUser();
   if (!user) return;
 
+  const archived = await archivedKeys(lessonId);
   await prisma.lessonTaskAnswer.deleteMany({
     where: {
       lessonId,
       userId: user.id,
-      ...(taskKey ? { taskKey } : {}),
+      taskKey: { ...(key ? { equals: key } : {}), notIn: archived },
     },
   });
 

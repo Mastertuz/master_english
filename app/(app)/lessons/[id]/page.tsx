@@ -4,10 +4,11 @@ import { trainLessonWordsAction } from "@/app/actions/lessons";
 import { LessonBlocks } from "@/components/lessons/LessonBlocks";
 import { LessonForm } from "@/components/lessons/LessonForm";
 import { SeenOnView } from "@/components/notifications/SeenOnView";
+import { AnswerComment } from "@/components/students/AnswerComment";
 import { SpeakButton } from "@/components/ui/SpeakButton";
 import { SubmitButton } from "@/components/ui/SubmitButton";
 import { effectiveTasks, overridesFor, tasksFor } from "@/lib/homework-personal";
-import { asBlocks, asTimeline } from "@/lib/lesson-content";
+import { archivedLessonTasks, asBlocks, asTimeline } from "@/lib/lesson-content";
 import { listBooks } from "@/lib/books";
 import { partOfSpeechRu } from "@/lib/part-of-speech";
 import { prisma } from "@/lib/prisma";
@@ -63,7 +64,7 @@ export default async function LessonPage({
   const readerId = student?.id ?? user.id;
 
   // Что ученик уже писал в заданиях урока — подставим в поля
-  const previous = await prisma.lessonTaskAnswer.findMany({
+  const allAnswers = await prisma.lessonTaskAnswer.findMany({
     where: { lessonId: lesson.id, userId: readerId },
     select: {
       id: true,
@@ -75,9 +76,17 @@ export default async function LessonPage({
       commentSeenAt: true,
     },
   });
+  const commonBlocks = asBlocks(lesson.blocks);
+  const archived = new Map(archivedLessonTasks(commonBlocks).map((item) => [item.key, item]));
+  const previous = allAnswers.filter((answer) => !archived.has(answer.taskKey));
+  const answersByKey = new Map(allAnswers.map((answer) => [answer.taskKey, answer]));
+  const archivedAnswers = [...archived.values()].flatMap((item) => {
+    const answer = answersByKey.get(item.key);
+    return answer && (student || answer.saved || answer.comment) ? [{ ...answer, ...item }] : [];
+  });
   const unseen = student
     ? 0
-    : previous.filter((answer) => answer.comment && !answer.commentSeenAt).length;
+    : allAnswers.filter((answer) => answer.comment && !answer.commentSeenAt).length;
   // Возвращаем только те ответы, которые ученик сохранил сам: остальное —
   // черновик, и урок начинается с чистого листа. Комментарии показываем всегда.
   const comments = Object.fromEntries(
@@ -130,9 +139,9 @@ export default async function LessonPage({
   // с правильными ответами
   const completed = Boolean(lesson.assignments[0]?.completedAt);
   // Материалы преподавателя не сериализуем для ученика.
-  const blocks = asBlocks(version?.blocks ?? lesson.blocks).map((block) =>
-    isAdmin ? block : { ...block, sample: "" },
-  );
+  const blocks = (version?.blocks ? asBlocks(version.blocks) : commonBlocks)
+    .filter((block) => !block.archived)
+    .map((block) => isAdmin ? block : { ...block, sample: "" });
   const resumeIndex = blocks.findIndex((block) => !block.hidden && block.resumeAfter && block.title);
   const resumeBlock = blocks[resumeIndex];
   const timeline = asTimeline(
@@ -304,6 +313,31 @@ export default async function LessonPage({
         isTeacher={isAdmin}
         review={student ? answerIds : undefined}
       />
+
+      {archivedAnswers.length > 0 ? (
+        <details className="card p-5">
+          <summary className="cursor-pointer text-[15px] font-semibold text-ink-900">
+            Ответы на предыдущую версию урока ({archivedAnswers.length})
+          </summary>
+          <ul className="mt-4 space-y-3">
+            {archivedAnswers.map((answer) => (
+              <li key={answer.id} className="rounded-xl border border-ink-200 p-4 text-[14px]">
+                <p className="text-[13px] text-ink-500">{answer.title}</p>
+                <p className="mt-1 font-medium text-ink-900">{answer.task.prompt}</p>
+                <p className="mt-1 whitespace-pre-wrap text-ink-700">Ответ — {answer.value || "пусто"}</p>
+                {student && answer.task.answer ? (
+                  <p className="mt-1 text-ink-600">Правильный вариант — {answer.task.answer}</p>
+                ) : null}
+                {student ? (
+                  <AnswerComment answerId={answer.id} comment={answer.comment} />
+                ) : answer.comment ? (
+                  <p className="mt-2 text-ink-700">Комментарий преподавателя — {answer.comment}</p>
+                ) : null}
+              </li>
+            ))}
+          </ul>
+        </details>
+      ) : null}
 
       <section className="card overflow-hidden">
         <div className="flex items-center justify-between border-b border-ink-200 p-4">

@@ -72,6 +72,8 @@ export type LessonBlock = {
   /** Скан страницы учебника или иллюстрация к чтению и говорению */
   imageUrl: string;
   imageAlt: string;
+  /** Задания прежней версии для просмотра сохранённых ответов. */
+  archived: boolean;
   /**
    * Блок скрыт от ученика. Преподаватель его видит с пометкой: например,
    * разбор вопросов с прошлого занятия нужен на самом уроке, а в материалах
@@ -176,6 +178,7 @@ export function asBlocks(value: unknown): LessonBlock[] {
       transcript: text(item.transcript),
       imageUrl: text(item.imageUrl),
       imageAlt: text(item.imageAlt),
+      archived: item.archived === true,
       hidden: item.hidden === true,
       text: text(item.text),
       tasks,
@@ -203,6 +206,18 @@ export function taskKey(
   task: LessonTask,
 ): string {
   return task.id || `${blockIndex}-${taskIndex}`;
+}
+
+export function archivedLessonTasks(blocks: LessonBlock[]) {
+  return blocks.flatMap((block, blockIndex) =>
+    block.archived
+      ? block.tasks.map((task, index) => ({
+          key: taskKey(blockIndex, index, task),
+          title: block.title,
+          task,
+        }))
+      : [],
+  );
 }
 
 export const BLOCK_LABELS: Record<LessonBlockKind, string> = {

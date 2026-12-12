@@ -27,6 +27,7 @@ export function emptyBlock(kind: LessonBlockKind): LessonBlock {
     transcript: "",
     imageUrl: "",
     imageAlt: "",
+    archived: false,
     hidden: false,
     text: "",
     tasks: [],

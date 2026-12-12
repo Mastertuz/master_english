@@ -51,7 +51,7 @@ export async function saveLessonContentAction(
   const lessonId = String(formData.get("lessonId") ?? "");
   const lesson = await prisma.lesson.findUnique({
     where: { id: lessonId },
-    select: { id: true, number: true },
+    select: { id: true, number: true, blocks: true },
   });
   if (!lesson) return { ok: false, message: "Урок не найден" };
 
@@ -70,11 +70,12 @@ export async function saveLessonContentAction(
   // Заданиям без id выдаём его при первом же сохранении: по нему потом
   // находятся ответы учеников
   const blocks = await prepareBlocks(payload.blocks, lessonId);
+  const archived = asBlocks(lesson.blocks).filter((block) => block.archived);
 
   await prisma.lesson.update({
     where: { id: lessonId },
     data: {
-      blocks,
+      blocks: [...blocks, ...archived],
       ...(payload.timeline === undefined
         ? {}
         : { timeline: asTimeline(payload.timeline) }),
@@ -205,7 +206,7 @@ async function prepareBlocks(
   lessonId: string,
   onlyUserId?: string,
 ): Promise<LessonBlock[]> {
-  const parsed = asBlocks(raw);
+  const parsed = asBlocks(raw).filter((block) => !block.archived);
   const renamed: { from: string; to: string }[] = [];
 
   const blocks = parsed.map((block, blockIndex) => ({

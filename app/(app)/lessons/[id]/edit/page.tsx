@@ -115,7 +115,7 @@ export default async function LessonEditPage({
       })
     : [];
 
-  let blocks = asBlocks(lesson.blocks);
+  let blocks = asBlocks(lesson.blocks).filter((block) => !block.archived);
   let timeline = asTimeline(lesson.timeline);
   let tasks = commonTasks.map(draftOf);
   const personalStats = { hasVersion: false, overrides: 0, personalTasks: 0 };
