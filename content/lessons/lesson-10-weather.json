@@ -3,82 +3,92 @@
   {
    "number": 10,
    "topic": "What's the weather like? Погода и планы",
-   "description": "Урок A2 о погоде и планах. В основной части — вопросы, прогноз, выбор одежды и запасной план. В дополнительных 25 минутах — сравнение температур, погода в прошлом, типичные сочетания и ещё один прогноз с перепиской.",
-   "goal": "Спросить о погоде, прочитать прогноз, сравнить условия и договориться по-английски о встрече или поездке.",
-   "durationMin": 85,
-   "level": "A2",
+   "description": "Урок B1 о том, как понять прогноз с разной степенью уверенности, сравнить условия и объяснить изменение планов. В домашнем задании — аудирование и устный прогноз.",
+   "goal": "Понять детали прогноза, передать вероятность и по-английски обосновать, когда и где встретиться, даже если погода изменится.",
+   "durationMin": 100,
+   "level": "B1",
    "bookTitle": "",
    "bookRef": "",
    "timeline": [
     {
      "time": "0–5",
      "title": "Погода в кадре",
-     "note": "Узнать четыре типа погоды по фотографиям"
+     "note": "Описать фотографии и объяснить, что бы вы сделали"
     },
     {
      "time": "5–10",
-     "title": "Слова для прогнозов и планов",
-     "note": "Выбрать полезные слова и составить свои фразы"
+     "title": "10 слов для прогноза и планов",
+     "note": "Применить 10 слов к прогнозу и выбору плана"
     },
     {
      "time": "10–17",
      "title": "Прямо сейчас",
-     "note": "It's cold, it's raining, there's ice"
+     "note": "Короткое повторение It's cold, it's raining, there's ice"
     },
     {
      "time": "17–22",
      "title": "По дороге на занятия",
-     "note": "Прочитать диалог и разыграть свою версию"
+     "note": "Прочитать диалог и обосновать совет"
     },
     {
      "time": "22–29",
      "title": "Прогноз погоды на выходные",
-     "note": "Прочитать прогноз и чат, объяснить выбор времени для пикника"
+     "note": "Сопоставить детали прогноза и сделать выводы по переписке"
     },
     {
      "time": "29–35",
      "title": "Обычно, сейчас и завтра",
-     "note": "Продолжение после чтения. Описать обычную погоду, погоду сейчас и прогноз"
+     "note": "Продолжение после чтения. Сравнить обычную погоду, погоду сейчас и прогноз"
     },
     {
-     "time": "35–41",
+     "time": "35–43",
+     "title": "Что ожидается и насколько точен прогноз",
+     "note": "Be expected to, probably, might и a chance of"
+    },
+    {
+     "time": "43–49",
      "title": "Спросите о погоде, температуре и дожде",
-     "note": "Как задать вопрос о погоде и коротко ответить"
+     "note": "Задать связанные вопросы о прогнозе"
     },
     {
-     "time": "41–49",
-     "title": "Что взять и что делать, если пойдёт дождь",
-     "note": "Should, don't need to и условие с if"
+     "time": "49–57",
+     "title": "Посоветуйте одежду и придумайте запасной план",
+     "note": "Повторить should и условие с if"
     },
     {
-     "time": "49–56",
+     "time": "57–64",
+     "title": "Объясните, почему планы меняются",
+     "note": "Unless, even if, although и because of"
+    },
+    {
+     "time": "64–71",
      "title": "Договоритесь о встрече",
-     "note": "Разыграть разговор с запасным планом"
+     "note": "Сравнить время и договориться о запасном плане"
     },
     {
-     "time": "56–60",
-     "title": "Ваш город за одну минуту",
-     "note": "Дать короткий прогноз и перейти к домашнему заданию"
+     "time": "71–75",
+     "title": "Ваш город за 60–90 секунд",
+     "note": "Дать прогноз и обосновать решение"
     },
     {
-     "time": "60–66",
+     "time": "75–81",
      "title": "Дополнительно · Сравнение температур",
      "note": "Warmer than, windier и the hottest"
     },
     {
-     "time": "66–72",
+     "time": "81–87",
      "title": "Дополнительно · Какая погода была вчера",
      "note": "It was, it rained и there were"
     },
     {
-     "time": "72–78",
+     "time": "87–93",
      "title": "Дополнительно · Слова из прогнозов",
      "note": "Heavy rain, strong winds, a few showers и clearing up"
     },
     {
-     "time": "78–85",
+     "time": "93–100",
      "title": "Дополнительно · Прогулка у реки",
-     "note": "Прочитать прогноз и переписку, выбрать маршрут"
+     "note": "Объяснить выбор маршрута по прогнозу и переписке"
     }
    ],
    "blocks": [
@@ -88,7 +98,8 @@
      "imageUrl": "/images/lessons/weather/four-scenes.webp",
      "imageAlt": "Четыре фотографии. Вверху слева друзья на траве под голубым небом, справа человек с зонтом у остановки. Внизу слева человек с собакой на набережной, ветер пригибает траву, справа велосипедист у канала, дальний берег почти не виден.",
      "paragraphs": [
-      "Рассмотрите фото слева направо, сначала верхний ряд. Подберите к каждому фото одно слово: sunny, rainy, windy, foggy. Затем выберите одно фото и скажите, что бы вы сделали в такую погоду."
+      "Рассмотрите фото слева направо, сначала верхний ряд. Подберите к каждому фото одно слово: sunny, rainy, windy, foggy. Затем выберите одно фото и скажите, что бы вы сделали в такую погоду.",
+      "Сравните два кадра и объясните выбор. Используйте whereas или because, например: I'd go to the park in the first photo, whereas I'd take the bus in the second one."
      ],
      "prompts": [
       "What's the weather like in the first photo?",
@@ -103,77 +114,53 @@
     },
     {
      "kind": "vocab",
-     "title": "Слова, которые помогают строить планы",
+     "title": "10 слов для прогноза и планов",
      "paragraphs": [
-      "Выберите три слова, которые пригодятся сегодня. Скажите по фразе: It's quite windy, so I'll take a jacket."
+      "Выберите три слова, которые помогут объяснить ваш выбор. Составьте прогноз, назовите его последствие и предложите план."
      ],
      "vocab": [
       {
-       "en": "sunny",
-       "ru": "солнечно"
+       "en": "forecast",
+       "ru": "прогноз (погоды)"
       },
       {
-       "en": "cloudy",
-       "ru": "облачно, пасмурно"
+       "en": "temperature",
+       "ru": "температура"
       },
       {
-       "en": "windy",
-       "ru": "ветрено"
-      },
-      {
-       "en": "foggy",
-       "ru": "туманно"
-      },
-      {
-       "en": "rainy",
-       "ru": "дождливо"
-      },
-      {
-       "en": "snowy",
-       "ru": "снежно"
-      },
-      {
-       "en": "icy",
-       "ru": "скользко из-за льда"
+       "en": "degree",
+       "ru": "градус"
       },
       {
        "en": "freezing",
-       "ru": "очень холодно, морозно"
+       "ru": "очень холодный, морозный"
       },
       {
-       "en": "warm",
-       "ru": "тепло"
-      },
-      {
-       "en": "cool",
-       "ru": "прохладно"
-      },
-      {
-       "en": "heavy rain",
-       "ru": "сильный дождь"
-      },
-      {
-       "en": "strong winds",
-       "ru": "сильный ветер"
-      },
-      {
-       "en": "a shower",
+       "en": "shower",
        "ru": "кратковременный дождь"
       },
       {
-       "en": "a weather forecast",
-       "ru": "прогноз погоды"
+       "en": "thunderstorm",
+       "ru": "гроза"
       },
       {
-       "en": "a raincoat",
-       "ru": "дождевик"
+       "en": "breeze",
+       "ru": "лёгкий ветерок"
       },
       {
-       "en": "go for a walk",
-       "ru": "пойти прогуляться"
+       "en": "frost",
+       "ru": "мороз; иней"
+      },
+      {
+       "en": "slippery",
+       "ru": "скользкий"
+      },
+      {
+       "en": "mild",
+       "ru": "мягкий, нехолодный (о погоде)"
       }
      ],
-     "sample": "Подсказки для преподавателя\n• Возьмите три слова, близкие к погоде сегодня. Чередуйте описание и решение: It's windy, so I'll take a jacket.\n• Для быстрой проверки назовите вещь, например a raincoat. Пусть ученик сам назовёт погоду, при которой она пригодится."
+     "sample": "Подсказки для преподавателя\n• Попросите ученика распределить десять слов по трём группам: прогноз и температура, осадки и ветер, влияние на планы. Примите осмысленные варианты группировки.\n• Ученик выбирает три слова и объясняет решение через so или because of.\n\nОбразец ответа\nThe forecast says there might be a shower, and the path will be slippery, so let's walk through town."
     },
     {
      "kind": "rule",
@@ -415,9 +402,60 @@
        ],
        "answer": "Go to the café",
        "explanation": "Кафе у парка — запасной вариант Нины."
+      },
+      {
+       "id": "l10-b1-weekend-6",
+       "kind": "choice",
+       "prompt": "Why does Nina suggest the café by the park?",
+       "options": [
+        "They can go indoors quickly if the weather changes.",
+        "The café is where they plan to start the picnic.",
+        "Nina expects it to rain all Saturday morning."
+       ],
+       "optionValues": [
+        "They can go indoors quickly if the weather changes.",
+        "The café is where they plan to start the picnic.",
+        "Nina expects it to rain all Saturday morning."
+       ],
+       "answer": "They can go indoors quickly if the weather changes.",
+       "explanation": "Из чата видно: кафе у парка позволяет сменить план, если дождь начнётся раньше."
+      },
+      {
+       "id": "l10-b1-weekend-7",
+       "kind": "choice",
+       "prompt": "If they have to postpone the picnic until Sunday, when is the better choice?",
+       "options": [
+        "Sunday afternoon",
+        "Sunday morning by the river",
+        "Both times are equally warm and windy"
+       ],
+       "optionValues": [
+        "Sunday afternoon",
+        "Sunday morning by the river",
+        "Both times are equally warm and windy"
+       ],
+       "answer": "Sunday afternoon",
+       "explanation": "В воскресенье после обеда сухо и теплее, а утром ожидается сильный ветер."
+      },
+      {
+       "id": "l10-b1-weekend-8",
+       "kind": "choice",
+       "prompt": "What does Saturday morning looks good mean in this chat?",
+       "options": [
+        "The forecast makes it a good time for their plan.",
+        "Nina has already been to the park this morning.",
+        "Nina knows it will stay sunny all day."
+       ],
+       "optionValues": [
+        "The forecast makes it a good time for their plan.",
+        "Nina has already been to the park this morning.",
+        "Nina knows it will stay sunny all day."
+       ],
+       "answer": "The forecast makes it a good time for their plan.",
+       "explanation": "Nina оценивает утро по прогнозу, чтобы выбрать время для пикника."
       }
      ],
-     "sample": "Подсказки для преподавателя\n• Если на прошлом занятии этот раздел уже прошли, воспользуйтесь кнопкой «Продолжить урок». Достаточно вспомнить два факта: суббота, 11:00 — встреча; 15:00 — сильный дождь.\n• Для первого чтения откройте с учеником обычную версию урока и попросите найти время, температуру и запасной план. Для каждого ответа пусть ученик покажет строку прогноза или реплику из чата.\n\nОтветы и объяснения\n1. Saturday at eleven\nSam предлагает встретиться в 11 утра в субботу, пока солнечно и сухо.\n\n2. 14 degrees\nВ строке Sat 15:00 указано 14°C.\n\n3. It'll be windy.\nSun 11:00: cloudy with strong winds.\n\n4. A picnic blanket\nSam спрашивает: Shall I bring a picnic blanket?\n\n5. Go to the café\nКафе у парка — запасной вариант Нины.\n\nОбразец ответа\nSaturday at eleven is best for the picnic because it'll be sunny and dry. It'll be eighteen degrees. If it starts raining early, we can go to the café by the park."
+     "sample": "Подсказки для преподавателя\n• Если на прошлом занятии этот раздел уже прошли, воспользуйтесь кнопкой «Продолжить урок». Достаточно вспомнить два факта: суббота, 11:00 — встреча; 15:00 — сильный дождь.\n• Для первого чтения откройте с учеником обычную версию урока и попросите найти время, температуру и запасной план. Для каждого ответа пусть ученик покажет строку прогноза или реплику из чата.\n\nОтветы и объяснения\n1. Saturday at eleven\nSam предлагает встретиться в 11 утра в субботу, пока солнечно и сухо.\n\n2. 14 degrees\nВ строке Sat 15:00 указано 14°C.\n\n3. It'll be windy.\nSun 11:00: cloudy with strong winds.\n\n4. A picnic blanket\nSam спрашивает: Shall I bring a picnic blanket?\n\n5. Go to the café\nКафе у парка — запасной вариант Нины.\n\nОбразец ответа\nSaturday at eleven is best for the picnic because it'll be sunny and dry. It'll be eighteen degrees. If it starts raining early, we can go to the café by the park.\n\nДополнительные вопросы B1\n6. They can go indoors quickly if the weather changes.\nИз чата видно: кафе у парка позволяет сменить план, если дождь начнётся раньше.\n\n7. Sunday afternoon\nВ воскресенье после обеда сухо и теплее, а утром ожидается сильный ветер.\n\n8. The forecast makes it a good time for their plan.\nNina оценивает утро по прогнозу, чтобы выбрать время для пикника."
     },
     {
      "kind": "rule",
@@ -503,7 +541,98 @@
      "paragraphs": [
       "Вспомните прогноз из чтения. Во сколько друзья встречаются? Когда ожидается дождь? Затем скажите, какая погода у вас обычно в это время года, какая она сейчас и какой будет завтра."
      ],
-     "sample": "Подсказки для преподавателя\n• Васил, начните здесь после чтения. Спросите: What time do they meet? When will it rain? Подойдут Saturday at eleven и At three on Saturday.\n• Назовите три подсказки — usually, right now, tomorrow. Пусть ученик закончит по одной фразе, затем заменит один уверенный прогноз с will на более осторожный с might.\n• Если ученик говорит It might to rain, повторите только начало It might … и попросите исправить фразу самому.\n\nОтветы и объяснения\n1. might rain\nMight rain — может пойти дождь. После might используем rain без to.\n\n2. rains\nOften показывает привычную погоду. С it в Present Simple нужно rains.\n\n3. is going to rain\nGoing to подходит для прогноза по тому, что видно сейчас.\n\n4. Minus three degrees\nДля отрицательной температуры используем minus, а после three — degrees.\n\nОбразец ответа\nIt usually rains here in autumn. It's cloudy right now. It'll be eighteen degrees at noon tomorrow, but it might rain later."
+     "sample": "Подсказки для преподавателя\n• Васил, начните здесь после чтения. Спросите: What time do they meet? When will it rain? Подойдут Saturday at eleven и At three on Saturday.\n• Назовите три подсказки — usually, right now, tomorrow. Пусть ученик закончит по одной фразе, затем заменит один уверенный прогноз с will на более осторожный с might.\n• Если ученик говорит It might to rain, повторите только начало It might … и попросите исправить фразу самому.\n\nОтветы и объяснения\n1. might rain\nMight rain — может пойти дождь. После might используем rain без to.\n\n2. rains\nOften показывает привычную погоду. С it в Present Simple нужно rains.\n\n3. is going to rain\nGoing to подходит для прогноза по тому, что видно сейчас.\n\n4. Minus three degrees\nДля отрицательной температуры используем minus, а после three — degrees.\n\nОбразец ответа\nIt usually rains here in autumn. It's cloudy right now. It'll be eighteen degrees at noon tomorrow, but it might rain later.\n\nПереход к B1\n• Попросите передать одно ожидание двумя способами: The wind might get stronger. / The wind is expected to get stronger. Затем переходите к следующему блоку."
+    },
+    {
+     "kind": "rule",
+     "title": "Что ожидается и насколько точен прогноз",
+     "formulas": [
+      "Be expected to + глагол. The wind is expected to get stronger. — Ожидается, что ветер усилится.",
+      "A 40 percent chance of + существительное или глагол с -ing. There's a 40 percent chance of showers. — Вероятность кратковременных дождей — 40%.",
+      "It'll probably stay dry. — Вероятно, будет сухо. It might clear up later. — Позже может проясниться."
+     ],
+     "rules": [
+      "В прогнозе be expected to передаёт ожидание. Might показывает возможность. Probably говорит, что событие кажется вероятным.",
+      "После might ставим глагол без to. После expected в этой конструкции нужен to.",
+      "После chance of можно поставить showers или snow. Если используете глагол, нужна форма с -ing, например a chance of it snowing."
+     ],
+     "examples": [
+      "Перед поездкой к озеру. It'll probably stay dry until noon, but the temperature is expected to fall after lunch.",
+      "Друзья решают, что взять. There's a chance of a thunderstorm, so I'll check the forecast again before we leave.",
+      "Перед вечерним катанием. It might freeze overnight. The path could be slippery in the morning."
+     ],
+     "tasks": [
+      {
+       "id": "l10-b1-certainty-1",
+       "kind": "choice",
+       "prompt": "Как передать прогноз «Ожидается, что ветер усилится»?",
+       "options": [
+        "The wind is expected to get stronger.",
+        "The wind is expected get stronger.",
+        "The wind might to get stronger."
+       ],
+       "optionValues": [
+        "The wind is expected to get stronger.",
+        "The wind is expected get stronger.",
+        "The wind might to get stronger."
+       ],
+       "answer": "The wind is expected to get stronger.",
+       "explanation": "В прогнозе используем be expected to + глагол."
+      },
+      {
+       "id": "l10-b1-certainty-2",
+       "kind": "fill",
+       "prompt": "Допишите предлог. There's a 60 percent chance ___ showers after lunch.",
+       "options": [],
+       "optionValues": [],
+       "answer": "of",
+       "explanation": "Вероятность дождя выражаем через a chance of showers."
+      },
+      {
+       "id": "l10-b1-certainty-3",
+       "kind": "choice",
+       "prompt": "Прогноз говорит о вероятном, но не гарантированном улучшении. Выберите сообщение.",
+       "options": [
+        "It'll probably clear up in the evening.",
+        "It cleared up yesterday evening.",
+        "It definitely won't clear up in the evening."
+       ],
+       "optionValues": [
+        "It'll probably clear up in the evening.",
+        "It cleared up yesterday evening.",
+        "It definitely won't clear up in the evening."
+       ],
+       "answer": "It'll probably clear up in the evening.",
+       "explanation": "Probably передаёт «вероятно», оставляя место для сомнения."
+      },
+      {
+       "id": "l10-b1-certainty-4",
+       "kind": "fill",
+       "prompt": "Впишите форму глагола get. There's a chance of it ___ colder overnight.",
+       "options": [],
+       "optionValues": [],
+       "answer": "getting",
+       "explanation": "После of ставим форму с -ing. Здесь получаем of it getting colder."
+      },
+      {
+       "id": "l10-b1-certainty-5",
+       "kind": "choice",
+       "prompt": "В прогнозе ожидают, что температура поднимется до 11 °C. Закончите сообщение. The temperature is expected to ___ to eleven degrees.",
+       "options": [
+        "rise",
+        "drop",
+        "stay"
+       ],
+       "optionValues": [
+        "rise",
+        "drop",
+        "stay"
+       ],
+       "answer": "rise",
+       "explanation": "Rise означает «подниматься». Направление изменения передаёт to eleven degrees."
+      }
+     ],
+     "sample": "Подсказки для преподавателя\n• Продиктуйте два прогноза с разной степенью уверенности. Попросите ученика решить, какой прозвучал увереннее, и объяснить свой выбор.\n• Предложите ученику перефразировать There's a chance of snow через might. Подойдёт It might snow.\n\nОтветы и объяснения\n1. The wind is expected to get stronger.\nВ прогнозе используем be expected to + глагол.\n\n2. of\nВероятность дождя выражаем через a chance of showers.\n\n3. It'll probably clear up in the evening.\nProbably передаёт «вероятно», оставляя место для сомнения.\n\n4. getting\nПосле of ставим форму с -ing. Здесь получаем of it getting colder.\n\n5. rise\nRise означает «подниматься». Направление изменения передаёт to eleven degrees."
     },
     {
      "kind": "rule",
@@ -689,40 +818,134 @@
      "sample": "Подсказки для преподавателя\n• Дайте прогноз в одном предложении: It might snow this evening. Попросите дать совет по одежде и договориться, что делать при снегопаде.\n• Дайте две опоры: You should … и If it …, we can …. Если слышите if it will snow, попросите сначала сказать It snows, а затем подставить эту форму после if.\n• Засчитывайте любой разумный запасной план, если условие и результат сформулированы понятно.\n\nОтветы и объяснения\n1. You should take gloves.\nПосле should ставим take без to.\n\n2. You don't need to bring an umbrella.\nDon't need to означает «необязательно».\n\n3. rains\nПосле if ставим Present Simple. С it получается rains.\n\n4. take\nПосле can нужен глагол без to.\n\n5. we'll stay indoors\nПосле if используем snows. В основной части говорим, что сделаем в этом случае: we'll stay indoors.\n\n6. gets\nПорядок частей изменился, но после if по-прежнему нужен Present Simple — gets.\n\nОбразец ответа\nYou should wear a warm coat and take your gloves. If it snows in the evening, we can meet at the café instead."
     },
     {
+     "kind": "rule",
+     "title": "Объясните, почему планы меняются",
+     "formulas": [
+      "Unless + Present Simple. We'll go skating unless it snows heavily. — Пойдём кататься, если не начнётся сильный снегопад.",
+      "Even if + Present Simple. I'll take a raincoat even if it's dry. — Возьму дождевик, даже если на улице сухо.",
+      "Because + предложение. We left early because it was getting colder. Because of + существительное. We left early because of the fog.",
+      "Although + предложение. Although it was cold, we went for a walk. — Хотя было холодно, мы пошли гулять."
+     ],
+     "rules": [
+      "Unless означает «если не». В простом прогнозе после unless используйте утвердительную форму. Unless it rains уже передаёт «если не пойдёт дождь».",
+      "Even if показывает, что решение не изменится и в этом случае. Unless называет обстоятельство, которое изменит план.",
+      "После although добавьте обстоятельство, которое ожидалось бы как помеха. Although it was windy, we enjoyed the walk."
+     ],
+     "examples": [
+      "Велопрогулка. We'll stick to our plan unless the paths are slippery.",
+      "Собираете рюкзак. Even if it's warm at noon, I'll take a jacket for the evening.",
+      "Объясняете перенос матча. They moved the match indoors because of the thunderstorm."
+     ],
+     "tasks": [
+      {
+       "id": "l10-b1-plans-1",
+       "kind": "fill",
+       "prompt": "Перефразируйте We'll go out if it doesn't snow. Впишите одно слово. We'll go out ___ it snows.",
+       "options": [],
+       "optionValues": [],
+       "answer": "unless",
+       "explanation": "Unless it snows = if it doesn't snow."
+      },
+      {
+       "id": "l10-b1-plans-2",
+       "kind": "choice",
+       "prompt": "Возьмёте перчатки при любом прогнозе. I'll take my gloves ___ it's warmer by three.",
+       "options": [
+        "even if",
+        "because of",
+        "unless"
+       ],
+       "optionValues": [
+        "even if",
+        "because of",
+        "unless"
+       ],
+       "answer": "even if",
+       "explanation": "Even if вводит обстоятельство, которое не меняет решение."
+      },
+      {
+       "id": "l10-b1-plans-3",
+       "kind": "fill",
+       "prompt": "Впишите because или because of. The organisers moved the match indoors ___ the thunderstorm.",
+       "options": [],
+       "optionValues": [],
+       "answer": "because of",
+       "explanation": "После пропуска стоит существительное the thunderstorm, поэтому подходит because of."
+      },
+      {
+       "id": "l10-b1-plans-4",
+       "kind": "choice",
+       "prompt": "Как сказать, что вы всё равно пошли гулять, хотя было ветрено?",
+       "options": [
+        "Although it was windy, we went for a walk.",
+        "Because of it was windy we went for a walk.",
+        "Unless it was windy we went for a walk."
+       ],
+       "optionValues": [
+        "Although it was windy we went for a walk.",
+        "Because of it was windy we went for a walk.",
+        "Unless it was windy we went for a walk."
+       ],
+       "answer": "Although it was windy we went for a walk.",
+       "explanation": "Although вводит контраст: несмотря на ветер, прогулка состоялась."
+      },
+      {
+       "id": "l10-b1-plans-5",
+       "kind": "fill",
+       "prompt": "Впишите форму be. We'll cycle to the park unless the roads ___ icy.",
+       "options": [],
+       "optionValues": [],
+       "answer": "are",
+       "explanation": "После unless о будущем используем Present Simple. С множественным roads нужна форма are."
+      },
+      {
+       "id": "l10-b1-plans-6",
+       "kind": "fill",
+       "prompt": "Впишите because или because of. We left early ___ the forecast had changed.",
+       "options": [],
+       "optionValues": [],
+       "answer": "because",
+       "explanation": "После пропуска есть подлежащее the forecast и глагол had changed. Перед таким предложением ставим because."
+      }
+     ],
+     "sample": "Подсказки для преподавателя\n• Дайте два условия и два решения, затем попросите ученика самому составить одну реплику с unless и одну с even if.\n• Если ученик путает because и because of, попросите сначала найти подлежащее и глагол после пропуска.\n\nОтветы и объяснения\n1. unless\nUnless it snows = if it doesn't snow.\n\n2. even if\nEven if вводит обстоятельство, которое не меняет решение.\n\n3. because of\nПосле пропуска стоит существительное the thunderstorm, поэтому подходит because of.\n\n4. Although it was windy, we went for a walk.\nAlthough вводит контраст: несмотря на ветер, прогулка состоялась.\n\n5. are\nПосле unless о будущем используем Present Simple. С множественным roads нужна форма are.\n\n6. because\nПосле пропуска есть подлежащее the forecast и глагол had changed. Перед таким предложением ставим because."
+    },
+    {
      "kind": "speaking",
      "title": "Договоритесь о встрече",
      "imageUrl": "/images/lessons/weather/snowy-meeting.webp",
      "imageAlt": "Двое друзей в тёплых куртках, шарфах и шапках разговаривают на площади во время снегопада.",
      "paragraphs": [
-      "Работайте в паре. Ученик A хочет встретиться у катка утром. Ученик B смотрит прогноз: в 10:00 ожидается снег и −4 °C, в 14:00 будет сухо и −1 °C. Договоритесь о времени, одежде и запасном плане. Потом поменяйтесь ролями."
+      "Ученик A хочет встретиться у катка утром. Ученик B смотрит прогноз. В 10:00 ожидается снег и −4 °C. К 14:00 будет сухо и −1 °C.",
+      "Обсудите два возможных времени и объясните, почему одно подходит лучше. Договоритесь, что надеть и куда пойти, если прогноз изменится. Используйте одну фразу с unless или even if. Затем поменяйтесь ролями."
      ],
      "prompts": [
-      "What's the weather going to be like?",
-      "What time shall we meet?",
-      "What should I wear?",
-      "What can we do if it snows?"
+      "What's the forecast for this morning?",
+      "Would three o'clock work better? Why?",
+      "What would you bring even if it stays dry?",
+      "What would make us change our plans?"
      ],
      "examples": [
-      "Let's meet at two. It'll be dry then.",
-      "Take your gloves. It'll still be cold.",
-      "If it snows, we can meet at the café instead."
+      "It'll probably be warmer by three, so let's meet then.",
+      "I'll bring my gloves even if it stays dry.",
+      "We can still go skating unless it snows heavily."
      ],
-     "sample": "Подсказки для преподавателя\n• Если вы занимаетесь один на один, возьмите роль B с прогнозом. Ученик предлагает время, уточняет одежду и задаёт один вопрос о запасном плане. Во втором раунде поменяйтесь ролями.\n• Проверьте три пункта: согласованное время, подходящая одежда, запасной вариант. Время может отличаться от образца, если ученик объясняет свой выбор.\n\nОбразец ответа\nA: Shall we go skating in the morning?\nB: The forecast says it'll snow at ten. How about two? It'll be dry then.\nA: Good idea. What should I wear?\nB: Take a warm coat and gloves. It'll be minus one.\nA: OK. If it snows again, let's meet at the café instead."
+     "sample": "Подсказки для преподавателя\n• Ученик предлагает время, сравнивает его с утренним вариантом и объясняет, при каком условии придётся изменить план.\n• Уточните, чем отличается решение с even if от решения с unless.\n\nОбразец ответа\nI checked the forecast this morning. It’s expected to snow at ten, when it’ll be about minus four. By two, it should be dry and closer to minus one, so let’s meet at the ice rink at three. I’ll bring my gloves even if it stays dry. We can go skating unless it starts snowing heavily. If that happens, we can meet at the café instead."
     },
     {
      "kind": "speaking",
      "title": "Ваш город за одну минуту",
      "paragraphs": [
-      "Расскажите другу, который едет к вам в гости, какая погода сейчас, какая обычно в это время года и что взять на прогулку. Добавьте прогноз на завтра и запасной план. Если не знаете прогноз, придумайте его.",
-      "Для подготовки к ОГЭ добавьте мнение о любимой погоде и причину. Используйте вопросы как опору для мини-монолога."
+      "Запишите четыре опорных слова и расскажите другу о погоде в вашем городе за 60–90 секунд. Сравните сегодняшние условия с обычными для сезона, назовите два факта из завтрашнего прогноза и уточните, насколько он надёжен.",
+      "Предложите, когда лучше встретиться, что взять и при каком условии изменить план. Свяжите мысли через although, because of, even if или unless."
      ],
      "prompts": [
-      "What's the weather like now?",
-      "What's it usually like at this time of year?",
-      "What's tomorrow's forecast?",
-      "What should your friend bring? What can you do indoors?"
+      "How does today's weather compare with what you usually get at this time of year?",
+      "What is expected to happen tomorrow? How sure are you?",
+      "Which time works better for your plan, and why?",
+      "What would make you change the plan?"
      ],
-     "sample": "Подсказки для преподавателя\n• Дайте 30 секунд на четыре опорных слова. Во время монолога отмечайте, прозвучали ли погода сейчас, обычная погода, прогноз и совет. Разберите одну типичную ошибку после ответа.\n• Для варианта в формате ОГЭ добавьте вопрос о любимой погоде и попросите объяснить причину. При подготовке ДЗ напомните, что устный прогноз нужно рассказать, а в поле достаточно записать опорные слова.\n\nОбразец ответа\nIt's cloudy and cool in my town right now. It's usually windy here in autumn. Tomorrow it'll be about twelve degrees, and it might rain after lunch. Bring a jacket and an umbrella. We can walk by the river in the morning. If it rains, we can go to the cinema. I like cool sunny days because I can spend more time outside."
+     "sample": "Подсказки для преподавателя\n• Дайте 30 секунд на план. Отметьте сравнение, прогноз, степень уверенности, причину выбора и запасной вариант.\n• Если ученик повторяет will, предложите передать один прогноз через is expected to или a chance of.\n\nОбразец ответа\nIt’s milder than usual in my town today, although there’s still a little frost in the shade. Tomorrow the temperature is expected to rise to eleven degrees. It’ll probably stay dry until noon, but there’s a chance of showers later. I’d go for a walk in the morning because the paths might get slippery after lunch. Bring a raincoat even if it looks bright when you leave. We can stick to our plan unless it starts raining early. If it does, we can go to the museum instead."
     },
     {
      "kind": "rule",
@@ -1126,18 +1349,6 @@
      "order": 3
     },
     {
-     "english": "humid",
-     "russian": "влажный, душный",
-     "partOfSpeech": "adjective",
-     "transcription": "/ˈhjuːmɪd/",
-     "example": "Summer in Singapore is hot and humid.",
-     "definition": "hot, with a lot of water in the air",
-     "definitionRu": "жаркий, с большим количеством влаги в воздухе",
-     "audioUrl": "",
-     "imageUrl": "",
-     "order": 4
-    },
-    {
      "english": "shower",
      "russian": "кратковременный дождь",
      "partOfSpeech": "noun",
@@ -1147,7 +1358,7 @@
      "definitionRu": "непродолжительный дождь",
      "audioUrl": "",
      "imageUrl": "",
-     "order": 5
+     "order": 4
     },
     {
      "english": "thunderstorm",
@@ -1159,7 +1370,7 @@
      "definitionRu": "буря с громкими раскатами и вспышками света в небе",
      "audioUrl": "",
      "imageUrl": "",
-     "order": 6
+     "order": 5
     },
     {
      "english": "breeze",
@@ -1171,19 +1382,7 @@
      "definitionRu": "слабый приятный ветер",
      "audioUrl": "",
      "imageUrl": "",
-     "order": 7
-    },
-    {
-     "english": "heatwave",
-     "russian": "сильная жара",
-     "partOfSpeech": "noun",
-     "transcription": "/ˈhiːtweɪv/",
-     "example": "During the heatwave the temperature reached 38 degrees.",
-     "definition": "a period of unusually hot weather",
-     "definitionRu": "период необычно жаркой погоды",
-     "audioUrl": "",
-     "imageUrl": "",
-     "order": 8
+     "order": 6
     },
     {
      "english": "frost",
@@ -1195,7 +1394,7 @@
      "definitionRu": "тонкий белый слой льда, который появляется на поверхностях в сильный холод",
      "audioUrl": "",
      "imageUrl": "",
-     "order": 9
+     "order": 7
     },
     {
      "english": "slippery",
@@ -1207,7 +1406,7 @@
      "definitionRu": "такой, на котором легко поскользнуться и упасть",
      "audioUrl": "",
      "imageUrl": "",
-     "order": 10
+     "order": 8
     },
     {
      "english": "mild",
@@ -1219,12 +1418,12 @@
      "definitionRu": "не такой холодный, как обычно",
      "audioUrl": "",
      "imageUrl": "",
-     "order": 11
+     "order": 9
     }
    ],
    "homework": {
     "title": "Домашнее задание · Планы по прогнозу",
-    "intro": "Примерно 25–30 минут. Проверьте короткие ответы, прочитайте прогноз для поездки и помогите друзьям изменить планы. В конце напишите сообщение и подготовьте голосовой прогноз. После выполнения нажмите «Отправить на проверку».",
+    "intro": "Сначала повторите основные конструкции и прочитайте прогноз для поездки. В аудировании прослушайте разговор один раз для общего смысла и ещё раз для деталей. Затем подготовьте устный прогноз и запишите опорные слова. После выполнения нажмите «Отправить на проверку».",
     "tasks": [
      {
       "section": "1. Короткие сообщения о погоде",
@@ -1459,24 +1658,68 @@
       "order": 17
      },
      {
-      "section": "5. Ответ другу и голосовой прогноз",
-      "kind": "TEACHER",
-      "prompt": "Ответьте Alex сообщением на английском (45–60 слов). Подтвердите время встречи, назовите один факт из прогноза с температурой, напишите, что возьмёте с собой, и предложите запасной план. Начните с Hi Alex!",
-      "text": "",
-      "options": [],
-      "answer": "",
-      "explanation": "Hi Alex! The eleven o'clock bus works for me. It'll be sunny and fifteen degrees at noon, so let's have lunch by the lake. I'll bring a raincoat and some sandwiches. If it starts raining early, let's get hot chocolate at the station café. See you on Saturday!",
+      "section": "5. Аудирование · A walk by the river",
+      "kind": "LISTENING",
+      "prompt": "Why do Maya and Leo decide to meet earlier?",
+      "options": [
+       "They want to finish the walk before the showers.",
+       "The group can only meet in the early morning.",
+       "The museum closes before noon."
+      ],
+      "answer": "They want to finish the walk before the showers.",
+      "explanation": "Лео говорит, что так они успеют вернуться до кратковременных дождей.",
+      "audioUrl": "/audio/lessons/weather/a-walk-by-the-river.mp3",
+      "transcript": "Maya: Hi, Leo. I've just checked the forecast for our walk by the river. It'll be mild in town, about eleven degrees, but the path may be slippery after last night's rain.\nLeo: I saw that. Is it going to rain again in the morning?\nMaya: It should stay dry until noon. Then there's a sixty percent chance of showers, and the breeze is expected to get stronger in the afternoon.\nLeo: We were going to meet at eleven, but how about ten instead? That gives us time to get back before the showers.\nMaya: Ten works for me. Let's take the high path through the park. It's a bit longer, but we won't have to walk by the river.\nLeo: Good idea. I'll bring a light raincoat even if it's dry when I leave. If it starts raining early, we can visit the museum instead. It opens at ten thirty.\nMaya: Great. I'll text the others so nobody turns up at eleven.",
       "order": 18
      },
      {
-      "section": "5. Ответ другу и голосовой прогноз",
+      "section": "5. Аудирование · A walk by the river",
+      "kind": "LISTENING",
+      "prompt": "What is the disadvantage of the route Maya suggests?",
+      "options": [
+       "It will take a little longer.",
+       "It will be closed until noon.",
+       "It runs right beside the river."
+      ],
+      "answer": "It will take a little longer.",
+      "explanation": "Maya говорит It's a bit longer про маршрут через парк.",
+      "order": 19
+     },
+     {
+      "section": "5. Аудирование · A walk by the river",
+      "kind": "LISTENING",
+      "prompt": "What will they do if the rain starts before they expect it?",
+      "options": [
+       "Visit the museum instead.",
+       "Wait by the river until it stops.",
+       "Follow the original route through town."
+      ],
+      "answer": "Visit the museum instead.",
+      "explanation": "Лео предлагает сходить в музей, если дождь начнётся раньше.",
+      "order": 20
+     },
+     {
+      "section": "5. Аудирование · A walk by the river",
+      "kind": "LISTENING",
+      "prompt": "Why will Maya text the others?",
+      "options": [
+       "To make sure they know the new meeting time.",
+       "To find out who can bring a raincoat.",
+       "To ask how long the route through the park takes."
+      ],
+      "answer": "To make sure they know the new meeting time.",
+      "explanation": "Фраза so nobody turns up at eleven означает, что Майя предупредит остальных о встрече в десять.",
+      "order": 21
+     },
+     {
+      "section": "6. Говорение · Прогноз для друга",
       "kind": "TEACHER",
-      "prompt": "Подготовьте голосовой прогноз для друга (6–8 предложений). Опишите погоду сейчас и обычную погоду в этом сезоне, дайте прогноз на завтра и посоветуйте одежду и занятие. Используйте will или might хотя бы один раз. В поле запишите 4–6 ключевых слов или коротких фраз. Сам прогноз расскажите на уроке.",
+      "prompt": "Подготовьте устный прогноз для друга на 60–90 секунд. Сравните сегодняшнюю погоду с обычной для сезона, назовите два факта о завтрашней погоде и уточните, насколько вы уверены в прогнозе. Предложите время встречи и запасной план. Используйте одну фразу с is expected to, might или a chance of и одну с unless или even if. В поле запишите 4–6 опорных слов. Сам прогноз расскажите на уроке.",
       "text": "",
       "options": [],
       "answer": "",
-      "explanation": "It's cloudy and cool now. It's usually windy here in autumn. I think it'll be sunny tomorrow morning. It might rain after lunch. Take a jacket and an umbrella. Let's go for a walk early. If it rains, we can go to the cinema.",
-      "order": 19
+      "explanation": "It’s milder than usual today, but the temperature is expected to drop overnight. Tomorrow it might snow before noon and it’ll be around minus two by three. Let’s meet in the afternoon because it should be drier. Bring your gloves even if it looks sunny. We can go skating unless it snows heavily. If it does, we can go to the café instead.",
+      "order": 22
      }
     ]
    }
