@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/admin/clips": ["./content/clips/*.txt", "./public/video/empower/unit1/*.vtt"],
+    "/api/admin/clips/library": ["./content/clips/archive.json.gz"],
     "/api/admin/clips": ["./content/clips/sintel.mp4"],
   },
   /**

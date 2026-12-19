@@ -4,7 +4,13 @@ export type Cue = {
   text: string;
   translation?: string;
 };
-export type Film = { title: string; src: string; cues: Cue[] };
+export type Film = {
+  title: string;
+  src: string;
+  cues: Cue[];
+  category?: string;
+  automatic?: boolean;
+};
 
 function seconds(time: string) {
   return time
@@ -25,7 +31,7 @@ export function parseSubtitles(input: string): Cue[] {
     const match = lines[i]
       .trim()
       .match(
-        /^((?:\d+:)?\d{2}:\d{2}[.,]\d{3})\s+-->\s+((?:\d+:)?\d{2}:\d{2}[.,]\d{3})(?:\s|$)/,
+        /^((?:\d+:)?\d{2}:\d{2}[.,]\d{1,3})\s+-->\s+((?:\d+:)?\d{2}:\d{2}[.,]\d{1,3})(?:\s|$)/,
       );
     if (!match) continue;
     const start = seconds(match[1]);
@@ -44,6 +50,18 @@ export function parseSubtitles(input: string): Cue[] {
   return cues.sort((a, b) => a.start - b.start);
 }
 
+export function activeCue(cues: Cue[], time: number) {
+  let lo = 0,
+    hi = cues.length;
+  while (lo < hi) {
+    const mid = (lo + hi) >>> 1;
+    if (cues[mid].start <= time) lo = mid + 1;
+    else hi = mid;
+  }
+  const cue = cues[lo - 1];
+  return cue && time < cue.end ? cue : undefined;
+}
+
 export function searchClips(films: Film[], query: string) {
   const words = query.replace(/’/g, "'").match(/[\p{L}\d']+/gu);
   if (!words && query.trim()) return [];
@@ -57,9 +75,34 @@ export function searchClips(films: Film[], query: string) {
         "(?![\\p{L}\\d])",
       "iu",
     );
+  const multi = words && words.length > 1;
   return films.flatMap((film) =>
     film.cues.flatMap((cue, index) => {
-      const hit = pattern?.exec(cue.text);
+      let hit = pattern?.exec(cue.text);
+      const next = film.cues[index + 1];
+      if (
+        !hit &&
+        multi &&
+        pattern &&
+        next &&
+        next.start - cue.end < 1.2 &&
+        next.end > cue.end
+      ) {
+        const text = cue.text + " " + next.text;
+        const joined = pattern.exec(text);
+        if (joined && joined.index < cue.text.length) {
+          cue = {
+            start: cue.start,
+            end: next.end,
+            text,
+            translation:
+              cue.translation && next.translation
+                ? cue.translation + " " + next.translation
+                : undefined,
+          };
+          hit = joined;
+        }
+      }
       if (pattern && !hit && !pattern.test(cue.translation ?? "")) return [];
       return [
         { film, cue, index, match: hit?.[0] ?? "", offset: hit?.index ?? 0 },
