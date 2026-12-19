@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  outputFileTracingIncludes: {
+    "/admin/clips": ["./content/clips/*.txt", "./public/video/empower/unit1/*.vtt"],
+    "/api/admin/clips": ["./content/clips/sintel.mp4"],
+  },
   /**
    * Папку сборки можно увести в сторону переменной окружения: рядом с
    * запущенным `next dev` прод-сборка иначе перезаписывает его манифесты,

@@ -37,7 +37,10 @@ export default async function AdminPage() {
             Всего аккаунтов: {users.length} · администраторов: {admins}
           </p>
         </div>
-        <CreateUserForm />
+        <div className="flex flex-wrap gap-2">
+          <Link className="btn-ghost" href="/admin/clips">Слова в кино</Link>
+          <CreateUserForm />
+        </div>
       </div>
 
       <div className="card overflow-hidden">

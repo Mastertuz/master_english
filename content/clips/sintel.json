@@ -1,0 +1,104 @@
+[
+  {
+    "title": "Sintel · В поисках дракона",
+    "src": "/api/admin/clips",
+    "cues": [
+      {
+        "start": 1.5,
+        "end": 3.0,
+        "text": "So...",
+        "translation": "Итак…"
+      },
+      {
+        "start": 3.4,
+        "end": 7.8,
+        "text": "What brings you to the land of the gatekeepers?",
+        "translation": "Что привело тебя в край хранителей врат?"
+      },
+      {
+        "start": 9.0,
+        "end": 11.5,
+        "text": "I'm searching for someone.",
+        "translation": "Я кое-кого ищу."
+      },
+      {
+        "start": 12.0,
+        "end": 16.2,
+        "text": "Someone very dear? A kindred spirit?",
+        "translation": "Кого-то очень близкого? Родственную душу?"
+      },
+      {
+        "start": 17.4,
+        "end": 19.0,
+        "text": "A dragon.",
+        "translation": "Дракона."
+      },
+      {
+        "start": 22.85,
+        "end": 25.75,
+        "text": "A dangerous quest for a lone hunter.",
+        "translation": "Опасное задание для одинокой охотницы."
+      },
+      {
+        "start": 26.95,
+        "end": 29.87,
+        "text": "I've been alone for as long as I can remember.",
+        "translation": "Сколько себя помню, я всегда была одна."
+      },
+      {
+        "start": 32.25,
+        "end": 35.5,
+        "text": "We're almost done. Shhh...",
+        "translation": "Мы почти закончили. Тише…"
+      },
+      {
+        "start": 35.75,
+        "end": 38.5,
+        "text": "Hey, sit still.",
+        "translation": "Эй, сиди смирно."
+      },
+      {
+        "start": 41.25,
+        "end": 45.25,
+        "text": "Good night, Scales.",
+        "translation": "Спокойной ночи, Скейлс."
+      },
+      {
+        "start": 48.35,
+        "end": 51.85,
+        "text": "Get him, Scales! Come on!",
+        "translation": "Лови его, Скейлс! Давай!"
+      },
+      {
+        "start": 54.0,
+        "end": 57.5,
+        "text": "Yeah! Come on!",
+        "translation": "Да! Давай!"
+      },
+      {
+        "start": 60.85,
+        "end": 62.5,
+        "text": "I have failed.",
+        "translation": "Я потерпела неудачу."
+      },
+      {
+        "start": 67.8,
+        "end": 71.5,
+        "text": "You've only failed to see...",
+        "translation": "Ты лишь не заметила…"
+      },
+      {
+        "start": 72.8,
+        "end": 75.5,
+        "text": "These are dragon lands, Sintel.",
+        "translation": "Это земли драконов, Синтел."
+      },
+      {
+        "start": 75.85,
+        "end": 79.0,
+        "text": "You are closer than you know.",
+        "translation": "Ты ближе, чем думаешь."
+      }
+    ]
+  }
+]
