@@ -490,3 +490,10 @@ model DictionaryCache {
   payload       Json?
   fetchedAt     DateTime @default(now())
 }
+
+/// Английские субтитры OPUS. Одна строка на фильм или эпизод.
+model DialogueIndex {
+  id String @id
+  searchText String
+  cues String
+}

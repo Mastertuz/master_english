@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Scenes, matches } from "./Scenes";
+import { Scenes } from "./Scenes";
+import { DialogueSearch } from "./DialogueSearch";
 import { activeCue, parseSubtitles, searchClips, type Film } from "@/lib/clips";
 
 type Hit = ReturnType<typeof searchClips>[number];
@@ -11,7 +12,7 @@ export function ClipStudy({ films }: { films: Film[] }) {
   const [failed, setFailed] = useState(false);
   const [attempt, retry] = useState(0);
   const [online, setOnline] = useState(false);
-  const [scenes, setScenes] = useState(false);
+  const [scenes, setScenes] = useState(true);
   const [captions, setCaptions] = useState("en");
   const [context, setContext] = useState(false);
   useEffect(() => {
@@ -99,7 +100,7 @@ export function ClipStudy({ films }: { films: Film[] }) {
             search("", "");
           }}
         >
-          Все реплики · {library.reduce((n, f) => n + f.cues.length, 0)}
+          Видеоархив · {library.reduce((n, f) => n + f.cues.length, 0)}
         </button>
       </div>
       {failed ? (
@@ -164,16 +165,16 @@ export function ClipStudy({ films }: { films: Film[] }) {
           className={!scenes ? "btn-primary" : "btn-ghost"}
           onClick={() => setScenes(false)}
         >
-          По репликам · {hits.length}
+          Видеоархив · {hits.length}
         </button>
         <button
           className={scenes ? "btn-primary" : "btn-ghost"}
           onClick={() => {
-            search(matches(query).length ? query : "", "");
+            search(query, "");
             setScenes(true);
           }}
         >
-          Популярные сцены · {matches(query).length || matches("").length}
+          Фильмы и сериалы · все реплики
         </button>
       </div>
       <div className={scenes ? "" : "grid gap-3 sm:grid-cols-[1fr_18rem]"}>
@@ -184,7 +185,7 @@ export function ClipStudy({ films }: { films: Film[] }) {
           aria-label="Поиск по репликам"
           placeholder={
             scenes
-              ? "Название, ключевое слово или фраза"
+              ? "Слово или фраза на английском"
               : "Английская фраза или перевод, если есть"
           }
           value={query}
@@ -263,7 +264,15 @@ export function ClipStudy({ films }: { films: Film[] }) {
         </div>
       )}
       {scenes ? (
-        <Scenes query={query} clear={() => search("", "")} />
+        <>
+          <DialogueSearch query={query} player={Player} />
+          <details className="card p-4">
+            <summary className="cursor-pointer">
+              Отдельная подборка роликов YouTube
+            </summary>
+            <Scenes />
+          </details>
+        </>
       ) : (
         <>
           <div className="flex flex-wrap gap-2">
@@ -569,7 +578,10 @@ function Player({
   const ref = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
   const [error, setError] = useState("");
-  const last = index + (cue === film.cues[index] ? 0 : 1);
+  const last =
+    "last" in hit && typeof hit.last === "number"
+      ? hit.last
+      : index + (cue === film.cues[index] ? 0 : 1);
   const start = context
     ? Math.max(0, cue.start - 5, film.cues[index - 1]?.start ?? cue.start)
     : Math.max(

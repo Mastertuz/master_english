@@ -49,74 +49,53 @@ const scenes = [
   ["Moana · Моана", "You're welcome · music video", "0DLzyvT4eUo"],
 ];
 
-const normalize = (text: string) =>
-  text
-    .toLowerCase()
-    .replace(/['’]/g, "")
-    .replace(/[^\p{L}\d]+/gu, " ")
-    .trim();
-export function matches(query: string) {
-  const key = normalize(query);
-  return scenes.filter(([title, keywords]) =>
-    normalize(title + " " + keywords).includes(key),
-  );
-}
-
-export function Scenes({ query, clear }: { query: string; clear: () => void }) {
-  const options = matches(query);
+export function Scenes() {
+  const options = scenes;
   const [selected, select] = useState("");
   const current = options.find((s) => s[2] === selected) ?? options[0];
   return (
     <section className="card space-y-4 p-4">
       <p className="text-sm text-ink-600">
-        Поиск по названию, ключевым словам и выбранным фразам. Английские
-        субтитры включаются, если они доступны на YouTube.
+        Эти ролики не привязаны к результатам поиска. Доступность субтитров
+        зависит от YouTube.
       </p>
-      {query && (
-        <button className="btn-ghost btn-sm" onClick={clear}>
-          Все сцены · {scenes.length}
-        </button>
-      )}
-      {current ? (
-        <div className="grid gap-4 lg:grid-cols-[minmax(0,1.9fr)_minmax(0,1fr)]">
-          <div>
-            <iframe
-              key={current[2]}
-              title={current[0]}
-              className="aspect-video min-h-[200px] w-full rounded-xl bg-black"
-              allowFullScreen
-              allow="encrypted-media; picture-in-picture"
-              referrerPolicy="strict-origin-when-cross-origin"
-              src={`https://www.youtube-nocookie.com/embed/${current[2]}?cc_load_policy=1&cc_lang_pref=en&playsinline=1`}
-            />
-            <h2 className="mt-4 font-semibold">{current[0]}</h2>
-            <p className="my-2">{current[1]}</p>
-            <a
-              className="text-sm text-brand-600 underline"
-              href={"https://www.youtube.com/watch?v=" + current[2]}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Открыть на YouTube ↗
-            </a>
-          </div>
-          <div className="max-h-[30rem] overflow-auto">
-            {options.map(([title, text, id]) => (
-              <button
-                key={id}
-                onClick={() => select(id)}
-                aria-current={current[2] === id}
-                className="block w-full cursor-pointer rounded-xl p-3 text-left hover:bg-ink-50 aria-current:bg-brand-50"
-              >
-                <span className="block text-xs text-ink-500">{title}</span>
-                {text}
-              </button>
-            ))}
-          </div>
+
+      <div className="grid gap-4 lg:grid-cols-[minmax(0,1.9fr)_minmax(0,1fr)]">
+        <div>
+          <iframe
+            key={current[2]}
+            title={current[0]}
+            className="aspect-video min-h-[200px] w-full rounded-xl bg-black"
+            allowFullScreen
+            allow="encrypted-media; picture-in-picture"
+            referrerPolicy="strict-origin-when-cross-origin"
+            src={`https://www.youtube-nocookie.com/embed/${current[2]}?cc_load_policy=1&cc_lang_pref=en&playsinline=1`}
+          />
+          <h2 className="mt-4 font-semibold">{current[0]}</h2>
+          <p className="my-2">{current[1]}</p>
+          <a
+            className="text-sm text-brand-600 underline"
+            href={"https://www.youtube.com/watch?v=" + current[2]}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Открыть на YouTube ↗
+          </a>
         </div>
-      ) : (
-        <p>В подборке нет такой сцены. Попробуйте поиск по репликам.</p>
-      )}
+        <div className="max-h-[30rem] overflow-auto">
+          {options.map(([title, text, id]) => (
+            <button
+              key={id}
+              onClick={() => select(id)}
+              aria-current={current[2] === id}
+              className="block w-full cursor-pointer rounded-xl p-3 text-left hover:bg-ink-50 aria-current:bg-brand-50"
+            >
+              <span className="block text-xs text-ink-500">{title}</span>
+              {text}
+            </button>
+          ))}
+        </div>
+      </div>
     </section>
   );
 }
